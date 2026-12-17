@@ -1,0 +1,9 @@
+{
+  "zones": [
+    { "name": "Indianapolis - White River", "lat": 39.7684, "lon": -86.1581, "overflow_threshold_inches": 1.5 },
+    { "name": "New Orleans - Lower 9th", "lat": 29.9511, "lon": -90.0715, "overflow_threshold_inches": 2.0 },
+    { "name": "Miami - Brickell", "lat": 25.7617, "lon": -80.1918, "overflow_threshold_inches": 2.5 },
+    { "name": "Seattle - Duwamish", "lat": 47.6062, "lon": -122.3321, "overflow_threshold_inches": 3.0 },
+    { "name": "Hilo - Wailuku River", "lat": 19.7241, "lon": -155.0868, "overflow_threshold_inches": 4.0 }
+  ]
+}
