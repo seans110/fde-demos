@@ -1,0 +1,9 @@
+version: 2
+
+seeds:
+  - name: practices
+    description: Synthetic list of 5,000 independent US medical practices. Raw and messy on purpose (repeated ids, stray spaces, mixed-case states, inconsistent website formats).
+  - name: signals
+    description: Synthetic buying signals per practice (job postings, new locations, reviews about wait times or billing, EHR contract end dates). signal_date is when it was seen; event_date is the contract end date for EHR signals.
+  - name: crm_accounts
+    description: Synthetic CRM export. Some practices are customers, and some are entered more than once with different spellings of name and address.

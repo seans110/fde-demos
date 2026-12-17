@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: int_crm_accounts_deduped
+    description: One row per real-world CRM organisation. Accounts sharing normalised name, address and zip are merged; customer status wins over prospect, prospect over churned.
+    columns:
+      - name: crm_entity_id
+        description: Lowest account_id in the group, used as the surviving key.
+        data_tests: [unique, not_null]
+      - name: source_account_count
+        description: How many CRM account rows were merged into this one.
+      - name: is_current_customer
+        data_tests: [not_null]
+
+  - name: int_practice_crm_match
+    description: Practices found in the CRM, one row per practice, matched on website domain or on name + address + zip.
+    columns:
+      - name: practice_id
+        data_tests: [unique, not_null]
+      - name: match_method
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [website_domain, name_address]
+
+  - name: int_practice_recent_signals
+    description: Signal counts per practice for the last `signal_window_days` (default 90), plus the next EHR contract end date inside `ehr_renewal_window_days`. Every practice has a row.
+    columns:
+      - name: practice_id
+        data_tests: [unique, not_null]

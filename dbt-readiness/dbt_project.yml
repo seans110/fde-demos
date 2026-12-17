@@ -1,0 +1,57 @@
+name: dbt_readiness
+version: "1.0.0"
+config-version: 2
+profile: dbt_readiness
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # The seeds are synthetic and anchored to this date, so the demo is reproducible.
+  # Set to null (or pass --vars '{as_of_date: null}') to score as of today.
+  as_of_date: "2026-12-17"
+
+  signal_window_days: 90        # how far back job postings, locations and reviews count
+  ehr_renewal_window_days: 180  # how far ahead an EHR contract end counts
+
+  # Points per signal. Counted signals are capped (signal_caps) so one noisy
+  # practice cannot run away with the score. The total is rescaled to 0-100.
+  readiness_weights:
+    job_posting: 8
+    new_location: 15
+    review_wait_time: 5
+    review_billing: 6
+    ehr_contract_ending: 25
+    legacy_ehr: 10
+    provider_fit: 10
+  signal_caps:
+    job_posting: 3
+    new_location: 2
+    review_wait_time: 4
+    review_billing: 4
+
+  legacy_ehr_vendors: ["Paper records", "In-house system"]
+  provider_fit_range: {min: 5, max: 50}
+  tier_thresholds: {hot: 45, warm: 25}   # score >= hot -> Hot, >= warm -> Warm, else Cold
+
+seeds:
+  dbt_readiness:
+    # Keep raw text raw: zips have leading zeros and dates are typed in staging.
+    practices:
+      +column_types: {zip: varchar}
+    signals:
+      +column_types: {signal_date: varchar, event_date: varchar}
+    crm_accounts:
+      +column_types: {zip: varchar, created_at: varchar}
+
+models:
+  dbt_readiness:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: practice_readiness
+    description: >
+      Call list for sales. One row per practice that is not a current customer, scored 0-100
+      on how ready it looks to buy, with a tier and the top three reasons in plain English.
+      Weights, caps and tier thresholds are vars in dbt_project.yml.
+    columns:
+      - name: practice_id
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_practices')
+                field: practice_id
+      - name: readiness_score
+        description: 0-100. Capped signal points divided by the maximum possible points.
+        data_tests: [not_null]
+      - name: tier
+        description: Hot, Warm or Cold, from `tier_thresholds`.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [Hot, Warm, Cold]
+      - name: top_reasons
+        description: Up to three reasons, highest-scoring first, separated by semicolons.
+        data_tests: [not_null]
+      - name: crm_status
+        description: prospect, churned, or "not in crm". Never customer.
+      - name: scored_as_of
+        description: The date the score was calculated for (var `as_of_date`).

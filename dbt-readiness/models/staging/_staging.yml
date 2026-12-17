@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: stg_practices
+    description: One clean, typed row per practice, with normalised keys for matching to the CRM.
+    columns:
+      - name: practice_id
+        description: Practice key.
+        data_tests: [unique, not_null]
+      - name: practice_name
+        data_tests: [not_null]
+      - name: state
+        description: Two-letter state code, upper case.
+        data_tests: [not_null]
+      - name: website_domain
+        description: Bare domain, e.g. example.com. Null when the practice has no website on file.
+      - name: name_key
+        description: Lower-cased name with punctuation and legal suffixes (LLC, PC, Inc) removed.
+      - name: address_key
+        description: Lower-cased street address with punctuation removed and street types abbreviated.
+
+  - name: stg_signals
+    description: One row per signal, typed and de-duplicated. Signals with no date are dropped.
+    columns:
+      - name: signal_id
+        data_tests: [unique, not_null]
+      - name: practice_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_practices')
+                field: practice_id
+      - name: signal_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [job_posting, new_location, review_wait_time, review_billing, ehr_contract_end]
+      - name: signal_date
+        description: Date the signal was observed.
+        data_tests: [not_null]
+      - name: event_date
+        description: Date the signal refers to, when different from when it was seen (EHR contract end date).
+
+  - name: stg_crm_accounts
+    description: One row per CRM account id. Fuzzy duplicates are resolved downstream.
+    columns:
+      - name: account_id
+        data_tests: [unique, not_null]
+      - name: crm_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [customer, prospect, churned]

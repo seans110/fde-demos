@@ -1,0 +1,7 @@
+dbt_readiness:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: readiness.duckdb   # created next to this file when you run from dbt-readiness/
+      threads: 4

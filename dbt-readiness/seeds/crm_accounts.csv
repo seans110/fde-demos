@@ -1,0 +1,911 @@
+account_id,account_name,address,city,state,zip,website,status,owner,created_at
+ACC-00258,Southpoint Urgent Care Physicians,"7031 River Avenue, Suite 800",Oxford,NE,25013,https://www.southpointurgentcarephysicians.example,customer,S. Haddad,2026-11-12
+ACC-00551,  Vasquez  Urology Practice LLC,9868 Washington Blvd.,Milton,GA,66026,http://www.vasquezurologypractice.example/,PROSPECT,M. Osei,2025-07-13
+ACC-00084,"LARKSPUR INTERNAL MEDICINE CENTER, LLC",6359 CEDAR DRIVE,Florence,MS,01316,http://www.larkspurinternalmedicinecenter.example/,customer,S. Haddad,2022-05-04
+ACC-00433,  Keystone  Pediatrics Practice Inc.,9835 Pine Blvd. Ste. 200,Florence,ND,21347,https://www.keystonepediatricspractice.example,customer,T. Brooks,2026-05-30
+ACC-00750,BEACON BEHAVIORAL HEALTH SPECIALISTS LLC,"1793 Spruce Dr., Ste. 700",Clayton,NM,73973,,prospect,A. Rivera,2024-10-03
+ACC-00544,Vista Women's Health Associates,"480 Hill Road, Suite 700",Lexington,WI,93202,http://www.vistawomenshealthassociates.example/,prospect,P. Novak,2022-02-24
+ACC-00867,Petrov Regional Health System 36,175 Hospital Drive,Ashland,MO,83760,HEALTHSYSTEM36.EXAMPLE,prospect,J. Chen,2023-04-05
+ACC-00635,Vista Orthopedics Physicians,5168 Pine Street,Springfield,AZ,39009,http://www.vistaorthopedicsphysicians.example/,churned,J. Chen,2022-07-05
+ACC-00700,"  REDWOOD  URGENT CARE GROUP, LLC","6132 Mill Drive, Ste. 300",Greenville,NJ,62974,https://www.redwoodurgentcaregroup.example/contact,churned,T. Brooks,2026-09-15
+ACC-00345,Petrov Women's Health Partners Inc.,1882 Lake Blvd.,Florence,AZ,65459,https://www.petrovwomenshealthpartners.example,customer,A. Rivera,2023-08-22
+ACC-00246,Juniper Gastroenterology Partners,8502 Church Street,Auburn,AZ,49418,www.junipergastroenterologypartners.example,customer,J. Chen,2024-02-17
+ACC-00794,"GLENVIEW ORTHOPEDICS SPECIALISTS, PLLC",9229 Washington Boulevard,Auburn,MI,77729,,customer,M. Osei,2024-09-13
+ACC-00562,Sandstone Urology Associates,"419 Pine Street, Suite 200",Milton,MT,53836,,prospect,T. Brooks,2026-08-27
+ACC-00447,Sullivan Urgent Care Clinic,4273 Hill Street,Dayton,SD,04551,http://www.sullivanurgentcareclinic.example/,customer,S. Haddad,2024-03-30
+ACC-00564,Ramirez Physical Therapy Clinic,"7293 Main Street, Suite 600",Florence,SC,05846,ramirezphysicaltherapyclinic.example,prospect,J. Chen,2023-03-21
+ACC-00531,Aspen Pediatrics Associates,"6638 River Road, Suite 400",Clinton,ND,41429,https://aspenpediatricsassociates.example,prospect,M. Osei,2025-03-08
+ACC-00122,Stonebridge Gastroenterology Practice Inc.,"9915 River Rd, Ste. 400",Dover,VA,72888,https://www.stonebridgegastroenterologypractice.example,customer,S. Haddad,2025-01-08
+ACC-00207,Willow Neurology Center,"858 Hill Boulevard, Suite 600",Bristol,IN,05439,,customer,M. Osei,2024-10-19
+ACC-00584,Peachtree Eye Care Partners,"1192 Main Boulevard, Suite 400",Troy,MT,65444,www.peachtreeeyecarepartners.example,prospect,T. Brooks,2024-09-14
+ACC-00611,Romero Cardiology Associates,7957 Oak Street,Lexington,AR,61771,https://www.romerocardiologyassociates.example,churned,A. Rivera,2023-12-02
+ACC-00666,"Sunrise Behavioral Health Associates, LLC",260 Chestnut Rd Suite 300,Cleveland,GA,38206,https://www.sunrisebehavioralhealthassociates.example,churned,A. Rivera,2026-10-31
+ACC-00078,Vista Eye Care Associates,"7034 Church Boulevard, Suite 900",Georgetown,DC,09574,https://www.vistaeyecareassociates.example,customer,A. Rivera,2022-12-04
+ACC-00740,"Gallagher Urgent Care Clinic, PLLC",5929 CHESTNUT AVE,Franklin,WY,38885,https://gallagherurgentcareclinic.example,prospect,J. Chen,2025-04-12
+ACC-00448,Redwood Urology Physicians,7486 River Boulevard,Greenville,NJ,00570,www.redwoodurologyphysicians.example,customer,P. Novak,2025-07-21
+ACC-00590,"  Liberty  Ear, Nose and Throat Clinic LLC",2420 Park Dr. Ste. 800,Bristol,MN,50765,https://www.libertyearnoseandthroatclinic.example,prospect,M. Osei,2022-06-20
+ACC-00109,Sunrise Pediatrics Center,"2596 Main Drive, Suite 600",Lexington,OR,03045,sunrisepediatricscenter.example,customer,T. Brooks,2024-03-02
+ACC-00410,Canyon Urgent Care Specialists,8965 River Drive,Columbia,AR,28350,http://www.canyonurgentcarespecialists.example/,customer,A. Rivera,2023-07-15
+ACC-00283,Highland Cardiology Partners LLC,"7349 Cedar Road, Suite 900",Monroe,NY,31485,https://highlandcardiologypartners.example,customer,A. Rivera,2026-01-05
+ACC-00328,Andersen Women's Health Specialists,"7944 Cedar Road, Suite 300",Oakland,PA,67848,https://andersenwomenshealthspecialists.example,customer,A. Rivera,2025-09-15
+ACC-00028,Nguyen Physical Therapy Group,2062 Park Street,Clinton,NY,70849,http://www.nguyenphysicaltherapygroup.example/,customer,P. Novak,2025-07-29
+ACC-00221,HAWTHORNE WOMEN'S HEALTH ASSOCIATES LLC,"6862 Spruce Rd, Ste. 500",Troy,CA,67552,www.hawthornewomenshealthassociates.example,customer,S. Haddad,2026-04-05
+ACC-00014,"  MAPLEWOOD  PHYSICAL THERAPY CLINIC, PLLC","9136 MAPLE BOULEVARD, STE. 200",Cleveland,DE,40082,,customer,P. Novak,2025-05-23
+ACC-00374,Clearwater Women's Health Clinic,3401 Church Drive,Dover,MT,44729,https://clearwaterwomenshealthclinic.example,customer,A. Rivera,2021-07-02
+ACC-00338,Iverson Eye Care Group LLC,"9266 Walnut St., Suite 300",Manchester,TN,68838,www.iversoneyecaregroup.example,customer,S. Haddad,2025-09-19
+ACC-00408,Heritage Dermatology Center,"9312 Mill Avenue, Suite 100",Clinton,AZ,61409,HERITAGEDERMATOLOGYCENTER.EXAMPLE,customer,J. Chen,2024-10-02
+ACC-00023,Keystone Internal Medicine Partners,2386 Elm Drive,Riverside,IA,87819,https://keystoneinternalmedicinepartners.example,customer,T. Brooks,2024-10-25
+ACC-00799,"WESTFIELD EAR, NOSE AND THROAT ASSOCIATES, LLC",3611 Mill Street Ste. 900,Burlington,CT,12169,westfieldearnoseandthroatassociates.example,prospect,J. Chen,2024-05-03
+ACC-00259,"Eriksen Ear, Nose & Throat Associates, PLLC","8641 Maple Rd, Ste. 400",Dover,IN,35319,ERIKSENEARNOSEANDTHROATASSOCIATES.EXAMPLE,customer,P. Novak,2021-08-30
+ACC-00303,Kim Eye Care Practice,"8075 WASHINGTON ST., STE. 600",Manchester,WY,38788,https://kimeyecarepractice.example,customer,M. Osei,2023-10-24
+ACC-00598,Abbott Physical Therapy Group,"6287 Park Street, Suite 400",Newport,NH,13344,http://www.abbottphysicaltherapygroup.example/,prospect,A. Rivera,2024-07-06
+ACC-00650,Oakridge Orthopedics Center,8964 Cedar Road,Hudson,KS,10161,OAKRIDGEORTHOPEDICSCENTER.EXAMPLE,churned,S. Haddad,2025-03-03
+ACC-00192,Glenview Eye Care Group,"2221 Church Drive, Suite 800",Clinton,WY,84820,www.glenvieweyecaregroup.example,customer,T. Brooks,2023-05-18
+ACC-00255,"Newbridge Cardiology Specialists, P.C.","7833 HILL STREET, STE. 900",Dayton,DE,61591,www.newbridgecardiologyspecialists.example,customer,M. Osei,2026-06-22
+ACC-00707,Silverlake Neurology Clinic,4333 Park St.,Oakland,LA,12445,,customer,S. Haddad,2022-05-14
+ACC-00125,Harbor Gastroenterology Clinic Inc.,7481 Mill Dr.,Arlington,NM,01069,https://www.harborgastroenterologyclinic.example,customer,M. Osei,2025-02-14
+ACC-00801,Orchard Urgent Care Center,"5741 CEDAR BOULEVARD, STE. 100",Riverside,AK,14631,ORCHARDURGENTCARECENTER.EXAMPLE,prospect,P. Novak,2025-09-21
+ACC-00488,Timberline Behavioral Health Practice,"619 Oak Road, Suite 600",Clinton,CA,59696,https://www.timberlinebehavioralhealthpractice.example/contact,prospect,J. Chen,2023-11-01
+ACC-00020,Sycamore Neurology Physicians,4355 Washington Avenue,Lancaster,NJ,35299,https://sycamoreneurologyphysicians.example,customer,M. Osei,2023-02-01
+ACC-00883,Kowalski Regional Health System 52,836 Hospital Drive,Lexington,KS,41856,www.healthsystem52.example,customer,P. Novak,2026-05-04
+ACC-00685,Dogwood Urgent Care Group,"230 Mill Avenue, Suite 300",Lebanon,WY,62775,www.dogwoodurgentcaregroup.example,churned,P. Novak,2023-06-25
+ACC-00097,Underwood Pediatrics Practice,"435 Hill Boulevard, Suite 200",Monroe,SC,36380,https://underwoodpediatricspractice.example,customer,T. Brooks,2023-03-29
+ACC-00623,Beacon Internal Medicine Practice LLC,7118 WALNUT AVE STE. 300,Monroe,NE,50513,https://www.beaconinternalmedicinepractice.example,churned,J. Chen,2022-05-04
+ACC-00381,Pinecrest Neurology Specialists,"7196 Hill Road, Suite 600",Hudson,PA,64240,www.pinecrestneurologyspecialists.example,customer,J. Chen,2024-09-03
+ACC-00606,"  FITZGERALD  BEHAVIORAL HEALTH PARTNERS, P.C.","945 MAIN BLVD., STE. 900",Ashland,MS,83278,https://www.fitzgeraldbehavioralhealthpartners.example/contact,churned,M. Osei,2026-04-05
+ACC-00363,Zimmerman Physical Therapy Physicians,"4818 Lake Boulevard, Suite 900",Manchester,MS,81794,https://www.zimmermanphysicaltherapyphysicians.example,customer,P. Novak,2022-03-17
+ACC-00008,Beacon Neurology Partners,"4272 Lake Drive, Suite 100",Lancaster,GA,02962,,customer,S. Haddad,2024-11-10
+ACC-00031,SCHWARTZ CARDIOLOGY PARTNERS INC.,258 LAKE ST. STE. 900,Winchester,WY,45981,www.schwartzcardiologypartners.example,customer,J. Chen,2022-04-29
+ACC-00402,Petrov Gastroenterology Center,"8663 Lake Avenue, Suite 900",Arlington,PA,42444,PETROVGASTROENTEROLOGYCENTER.EXAMPLE,customer,M. Osei,2022-01-19
+ACC-00769,"Juniper Eye Care Partners, P.C.","4803 Spruce Blvd., Ste. 300",Arlington,AZ,32539,,prospect,A. Rivera,2021-10-17
+ACC-00853,Lighthouse Regional Health System 22,778 Hospital Drive,Jackson,SC,54878,https://www.healthsystem22.example/contact,customer,A. Rivera,2025-07-26
+ACC-00062,"Goldberg Ear, Nose and Throat Practice","152 Church Road, Suite 600",Cleveland,NJ,28049,https://www.goldbergearnoseandthroatpractice.example,customer,M. Osei,2025-02-28
+ACC-00102,Whitfield Urgent Care Specialists,"4057 Oak Road, Suite 100",Ashland,WY,49575,,customer,S. Haddad,2021-08-28
+ACC-00811,"Keystone Orthopedics Group, P.C.",4800 Church St.,Troy,NY,53458,https://www.keystoneorthopedicsgroup.example,prospect,T. Brooks,2026-02-02
+ACC-00262,"Sagebrush Ear, Nose and Throat Center",5407 Maple Boulevard,Ashland,CT,64332,sagebrushearnoseandthroatcenter.example,customer,M. Osei,2026-06-28
+ACC-00235,Northgate Behavioral Health Associates,5391 Park Street,Winchester,OR,04294,www.northgatebehavioralhealthassociates.example,customer,S. Haddad,2023-07-29
+ACC-00286,Pinecrest Urology Group,"9103 Elm Boulevard, Suite 700",Auburn,MD,34725,PINECRESTUROLOGYGROUP.EXAMPLE,customer,M. Osei,2022-03-06
+ACC-00418,Lakeside Internal Medicine Partners,"6382 CHURCH AVE, STE. 700",Lexington,CO,33599,https://www.lakesideinternalmedicinepartners.example,customer,S. Haddad,2024-12-11
+ACC-00068,"  Beacon  Behavioral Health Specialists, PLLC","1793 Spruce Drive, Suite 700",Clayton,NM,73973,beaconbehavioralhealthspecialists.example,customer,P. Novak,2026-11-02
+ACC-00141,"Morningside Ear, Nose and Throat Practice, LLC","4006 Hill Ave, Ste. 800",Madison,MA,87011,http://www.morningsideearnoseandthroatpractice.example/,customer,M. Osei,2024-10-11
+ACC-00744,"Petrov Orthopedics Associates, PLLC",2342 Main St.,Lancaster,AL,14503,,customer,P. Novak,2026-08-01
+ACC-00074,Heritage Women's Health Partners,"109 Elm Road, Suite 200",Riverside,IA,99565,,customer,P. Novak,2021-12-05
+ACC-00748,"Whitfield Urgent Care Specialists, PLLC",4057 Oak Road Ste. 100,Ashland,WY,49575,https://whitfieldurgentcarespecialists.example,customer,P. Novak,2024-04-17
+ACC-00173,"DELGADO PHYSICAL THERAPY CLINIC, PLLC",7945 Maple Rd Ste. 300,Madison,CT,63051,,customer,J. Chen,2026-10-09
+ACC-00770,"  Northgate  Cardiology Specialists, PLLC",422 Walnut Drive Suite 100,Hudson,TX,02682,http://www.northgatecardiologyspecialists.example/,customer,P. Novak,2023-11-18
+ACC-00596,Orchard Behavioral Health Physicians,3632 Elm Avenue,Dover,KS,45897,http://www.orchardbehavioralhealthphysicians.example/,prospect,M. Osei,2026-11-10
+ACC-00434,Keystone Orthopedics Group,4800 Church Street,Troy,NY,53458,www.keystoneorthopedicsgroup.example,customer,T. Brooks,2025-02-12
+ACC-00322,Vasquez Cardiology Clinic,6119 Park Avenue,Manchester,MA,51404,vasquezcardiologyclinic.example,customer,J. Chen,2021-12-11
+ACC-00518,Iverson Physical Therapy Clinic,"6413 Pine Boulevard, Suite 300",Florence,MI,38325,,prospect,T. Brooks,2021-09-23
+ACC-00265,"Foothills Ear, Nose and Throat Physicians",8398 Maple Boulevard,Dayton,DE,57019,FOOTHILLSEARNOSEANDTHROATPHYSICIANS.EXAMPLE,customer,A. Rivera,2022-10-29
+ACC-00181,  Longview  Orthopedics Associates LLC,1102 Pine Street,Salem,TN,11858,www.longvieworthopedicsassociates.example,customer,J. Chen,2021-08-21
+ACC-00820,Brookside Eye Care Group,"1222 MAIN AVE, STE. 400",Lancaster,PA,05710,https://www.brooksideeyecaregroup.example,customer,M. Osei,2026-01-19
+ACC-00731,"Canyon Cardiology Practice, LLC",2033 Park Rd Suite 400,Auburn,GA,61526,http://www.canyoncardiologypractice.example/,customer,A. Rivera,2023-08-18
+ACC-00676,Zimmerman Dermatology Practice,"4391 Church Road, Suite 700",Dayton,DE,33415,https://www.zimmermandermatologypractice.example,churned,T. Brooks,2024-02-12
+ACC-00093,Vasquez Behavioral Health Group,1884 Walnut Drive,Fairview,OR,20161,https://vasquezbehavioralhealthgroup.example,customer,A. Rivera,2023-03-30
+ACC-00176,Tamarack Physical Therapy Clinic,"9795 Cedar Drive, Suite 200",Oakland,TX,95558,https://tamarackphysicaltherapyclinic.example,customer,S. Haddad,2022-08-10
+ACC-00416,Silverlake Neurology Clinic,4333 Park St.,Oakland,LA,12445,silverlakeneurologyclinic.example,customer,J. Chen,2024-02-22
+ACC-00632,"WILLOW BEHAVIORAL HEALTH PHYSICIANS, P.C.",2855 CEDAR AVENUE,Lexington,IA,11939,http://www.willowbehavioralhealthphysicians.example/,churned,M. Osei,2026-03-05
+ACC-00179,"Okafor Pediatrics Clinic, P.C.","5101 River Drive, Ste. 100",Springfield,OR,04101,okaforpediatricsclinic.example,customer,J. Chen,2022-04-04
+ACC-00335,Romero Orthopedics Center,"5966 Chestnut Road, Suite 300",Madison,CT,18832,www.romeroorthopedicscenter.example,customer,J. Chen,2023-02-22
+ACC-00006,Ridgeline Cardiology Specialists,6881 Maple Boulevard,Clinton,AZ,07004,http://www.ridgelinecardiologyspecialists.example/,customer,M. Osei,2021-09-03
+ACC-00166,Redwood Physical Therapy Physicians,"1669 Elm Avenue, Suite 400",Oxford,KY,92327,https://www.redwoodphysicaltherapyphysicians.example,customer,S. Haddad,2023-07-15
+ACC-00709,"  COASTAL  DERMATOLOGY CENTER, PLLC","4331 Elm Blvd., Ste. 700",Lancaster,VA,97274,,customer,J. Chen,2025-11-24
+ACC-00640,DONOVAN ORTHOPEDICS CENTER,3570 Lake Dr.,Fairview,ME,02683,,churned,A. Rivera,2024-09-10
+ACC-00494,"Millbrook Ear, Nose and Throat Partners Inc.","7524 WASHINGTON AVE, STE. 700",Clinton,KY,09687,,prospect,S. Haddad,2022-02-28
+ACC-00041,Highland Pediatrics Center,7532 Main Street,Columbia,MI,17436,,customer,P. Novak,2023-10-21
+ACC-00717,Ridgeline Neurology Clinic LLC,2620 Lake Ave,Monroe,SD,31546,,customer,M. Osei,2026-09-19
+ACC-00154,Foxglove Orthopedics Physicians,6999 Oak Street,Hamilton,KY,16999,https://foxgloveorthopedicsphysicians.example,customer,S. Haddad,2026-06-17
+ACC-00004,Willow Behavioral Health Clinic Inc.,9775 Chestnut St. Ste. 800,Newport,SD,81351,https://www.willowbehavioralhealthclinic.example,customer,J. Chen,2025-04-11
+ACC-00136,"ROSARIO EAR, NOSE AND THROAT PARTNERS",8519 Oak Blvd. Ste. 700,Jackson,KS,58659,ROSARIOEARNOSEANDTHROATPARTNERS.EXAMPLE,customer,A. Rivera,2026-04-20
+ACC-00784,"  Bluegrass  Women's Health Center, LLC",2150 Elm Drive,Franklin,VA,99735,,customer,S. Haddad,2022-09-28
+ACC-00163,Ironwood Urgent Care Center,"2552 Pine Boulevard, Suite 700",Winchester,NH,23376,www.ironwoodurgentcarecenter.example,customer,S. Haddad,2025-01-19
+ACC-00365,Zimmerman Urgent Care Specialists LLC,4550 MILL BLVD.,Fairview,ID,31419,https://www.zimmermanurgentcarespecialists.example/contact,customer,M. Osei,2024-07-05
+ACC-00605,Kingsway Orthopedics Clinic,3728 Oak Drive,Columbia,OH,25398,https://kingswayorthopedicsclinic.example,churned,M. Osei,2025-01-09
+ACC-00372,Whitfield Women's Health Specialists,"2323 Oak Avenue, Suite 600",Oxford,NY,52533,WHITFIELDWOMENSHEALTHSPECIALISTS.EXAMPLE,customer,A. Rivera,2025-04-19
+ACC-00186,Obrien Behavioral Health Clinic,6867 River Boulevard,Arlington,UT,71308,www.obrienbehavioralhealthclinic.example,customer,P. Novak,2022-08-25
+ACC-00774,"Keystone Physical Therapy Specialists, PLLC","8397 Chestnut Blvd., Suite 500",Dover,NY,36559,,prospect,T. Brooks,2022-06-13
+ACC-00705,Timberline Physical Therapy Practice,2293 Spruce Dr.,Jackson,GA,14093,www.timberlinephysicaltherapypractice.example,churned,T. Brooks,2021-08-25
+ACC-00199,Goldberg Orthopedics Associates,3522 Cedar Street,Dover,AL,87642,,customer,T. Brooks,2026-10-10
+ACC-00003,Pinecrest Urology Center,8543 Mill Street,Springfield,NY,29891,pinecresturologycenter.example,customer,J. Chen,2025-01-05
+ACC-00135,"Quinn Ear, Nose and Throat Clinic, PLLC",662 Chestnut Avenue,Kingston,CT,76387,quinnearnoseandthroatclinic.example,customer,S. Haddad,2024-03-28
+ACC-00667,Quail Urology Associates,"3083 Church Drive, Suite 200",Florence,FL,43907,quailurologyassociates.example,churned,M. Osei,2023-11-13
+ACC-00515,Larkspur Urgent Care Center,"7683 Hill Drive, Suite 400",Oakland,KS,51738,larkspururgentcarecenter.example,prospect,S. Haddad,2024-01-15
+ACC-00565,Elmhurst Neurology Partners,"9530 Pine Street, Suite 200",Springfield,WV,75344,elmhurstneurologypartners.example,prospect,T. Brooks,2022-11-11
+ACC-00800,"NORTHGATE DERMATOLOGY CENTER, PLLC",7828 Oak Street,Winchester,TX,02860,http://www.northgatedermatologycenter.example/,churned,J. Chen,2025-11-26
+ACC-00442,Blackwell Gastroenterology Physicians,4043 Hill Road,Auburn,MN,59798,http://www.blackwellgastroenterologyphysicians.example/,customer,A. Rivera,2022-12-31
+ACC-00695,Delgado Internal Medicine Partners,"2443 Pine Boulevard, Suite 200",Arlington,IA,89293,,churned,M. Osei,2022-04-10
+ACC-00668,  Nakamura  Physical Therapy Practice,9051 Hill Rd Ste. 400,Riverside,AZ,59448,NAKAMURAPHYSICALTHERAPYPRACTICE.EXAMPLE,churned,S. Haddad,2023-12-28
+ACC-00288,"QUINN CARDIOLOGY ASSOCIATES, LLC",4740 CEDAR ROAD STE. 100,Riverside,TX,99824,https://quinncardiologyassociates.example,customer,M. Osei,2022-07-01
+ACC-00362,Castillo Women's Health Clinic Inc.,"9591 Oak Boulevard, Ste. 600",Florence,LA,25901,castillowomenshealthclinic.example,customer,M. Osei,2021-11-02
+ACC-00096,"LARKSPUR GASTROENTEROLOGY PRACTICE, LLC","5297 Hill St., Suite 600",Burlington,TN,34599,larkspurgastroenterologypractice.example,customer,S. Haddad,2022-05-22
+ACC-00651,Southpoint Urology Practice,2949 Mill Boulevard,Clinton,LA,79291,,churned,A. Rivera,2026-09-27
+ACC-00674,Southpoint Eye Care Center,4364 Mill Avenue,Lexington,UT,64883,https://www.southpointeyecarecenter.example/contact,churned,P. Novak,2025-11-09
+ACC-00267,SULLIVAN GASTROENTEROLOGY PRACTICE,2446 Church Ave,Florence,MA,83211,https://www.sullivangastroenterologypractice.example,customer,P. Novak,2021-08-07
+ACC-00318,Huang Behavioral Health Partners,"6774 Elm Avenue, Suite 700",Springfield,MA,24956,huangbehavioralhealthpartners.example,customer,J. Chen,2026-10-12
+ACC-00052,"Keystone Ear, Nose & Throat Practice","9486 Main Street, Ste. 400",Arlington,TN,83619,http://www.keystoneearnoseandthroatpractice.example/,customer,A. Rivera,2022-01-10
+ACC-00526,Abbott Urology Practice,4311 Park Drive,Clinton,KS,39384,,prospect,J. Chen,2025-09-26
+ACC-00239,Brookside Cardiology Practice,"6069 Washington Street, Suite 800",Franklin,AZ,40631,https://brooksidecardiologypractice.example,customer,S. Haddad,2022-09-04
+ACC-00217,Crossroads Women's Health Associates LLC,"7335 SPRUCE DR., SUITE 600",Monroe,MD,59027,www.crossroadswomenshealthassociates.example,customer,S. Haddad,2026-09-01
+ACC-00609,Summit Urgent Care Practice,"5703 Oak Street, Suite 200",Kingston,MN,69935,https://summiturgentcarepractice.example,churned,M. Osei,2024-04-03
+ACC-00407,Abbott Gastroenterology Clinic,"7101 Main Boulevard, Suite 200",Dayton,MA,69582,https://www.abbottgastroenterologyclinic.example,customer,A. Rivera,2024-05-04
+ACC-00573,Patel Family Medicine Physicians Inc.,469 PARK BOULEVARD,Auburn,MS,92680,https://www.patelfamilymedicinephysicians.example,prospect,S. Haddad,2022-04-28
+ACC-00311,"Rosario Ear, Nose & Throat Specialists, PLLC","8908 CEDAR BOULEVARD, STE. 100",Arlington,FL,43787,ROSARIOEARNOSEANDTHROATSPECIALISTS.EXAMPLE,customer,A. Rivera,2022-08-18
+ACC-00282,Meadow Pediatrics Clinic,5332 Pine Boulevard,Chester,NY,76997,http://www.meadowpediatricsclinic.example/,customer,A. Rivera,2024-12-29
+ACC-00469,Blackwell Neurology Specialists,"8749 Church Avenue, Suite 700",Troy,HI,03012,https://www.blackwellneurologyspecialists.example/contact,prospect,T. Brooks,2023-09-16
+ACC-00187,Millbrook Eye Care Physicians Inc.,8164 Mill Dr.,Dayton,OH,33851,,customer,M. Osei,2022-05-07
+ACC-00207,Willow Neurology Center,"858 Hill Boulevard, Suite 600",Bristol,IN,05439,,customer,M. Osei,2024-10-19
+ACC-00422,"OBRIEN FAMILY MEDICINE SPECIALISTS, P.C.",1818 River Ave Ste. 600,Florence,DE,63204,https://www.obrienfamilymedicinespecialists.example/contact,customer,A. Rivera,2024-03-07
+ACC-00200,Newbridge Neurology Partners,5422 Washington Avenue,Dover,CO,15696,https://www.newbridgeneurologypartners.example,customer,J. Chen,2025-01-06
+ACC-00543,Willow Physical Therapy Specialists,2859 Maple Road,Marion,AR,30186,http://www.willowphysicaltherapyspecialists.example/,prospect,S. Haddad,2025-08-22
+ACC-00305,Obrien Pediatrics Center,8163 River Drive,Burlington,MA,68061,,customer,S. Haddad,2023-08-14
+ACC-00453,Sunrise Physical Therapy Partners,"639 River Boulevard, Suite 400",Ashland,OH,79754,https://sunrisephysicaltherapypartners.example,prospect,S. Haddad,2024-08-12
+ACC-00160,"RAMIREZ URGENT CARE PARTNERS, LLC",439 Oak Dr.,Jackson,CO,61111,https://www.ramirezurgentcarepartners.example/contact,customer,S. Haddad,2026-08-05
+ACC-00833,Kingsway Regional Health System 2,894 Hospital Drive,Springfield,IL,86290,https://healthsystem2.example,customer,M. Osei,2026-05-14
+ACC-00197,Windmill Women's Health Specialists,8920 River Road,Jackson,TX,75545,WINDMILLWOMENSHEALTHSPECIALISTS.EXAMPLE,CUSTOMER,A. Rivera,2021-09-15
+ACC-00275,"SUMMIT DERMATOLOGY CENTER, PLLC",9469 Hill Rd Ste. 400,Monroe,AL,87052,summitdermatologycenter.example,customer,S. Haddad,2026-05-09
+ACC-00613,Highland Orthopedics Group,4196 Park Avenue,Hudson,NC,78175,https://www.highlandorthopedicsgroup.example,churned,A. Rivera,2024-04-30
+ACC-00091,Union Urgent Care Center,8119 Main Avenue,Marion,WY,19312,https://www.unionurgentcarecenter.example/contact,customer,T. Brooks,2025-05-21
+ACC-00188,"Chandra Women's Health Clinic, PLLC","4607 CHURCH DR., STE. 100",Columbia,SC,22380,https://chandrawomenshealthclinic.example,customer,A. Rivera,2022-02-19
+ACC-00747,Underwood Pediatrics Practice,435 HILL BOULEVARD STE. 200,Monroe,SC,36380,,customer,A. Rivera,2023-11-08
+ACC-00180,"GREENFIELD EYE CARE PRACTICE, P.C.","4542 HILL AVE, STE. 200",Dover,KY,59281,https://www.greenfieldeyecarepractice.example,customer,T. Brooks,2021-11-07
+ACC-00819,BEACON DERMATOLOGY PARTNERS INC.,2123 WASHINGTON BLVD.,Columbia,DE,33968,,prospect,P. Novak,2025-04-10
+ACC-00314,"Ridgeline Neurology Clinic, P.C.",2620 LAKE AVE,Monroe,SD,31546,http://www.ridgelineneurologyclinic.example/,customer,M. Osei,2022-02-14
+ACC-00272,"SULLIVAN PHYSICAL THERAPY SPECIALISTS, PLLC",8390 LAKE RD,Auburn,NJ,06135,www.sullivanphysicaltherapyspecialists.example,customer,P. Novak,2026-11-08
+ACC-00359,Rosario Behavioral Health Clinic,"1172 Walnut Boulevard, Suite 300",Manchester,CA,73556,https://rosariobehavioralhealthclinic.example,customer,S. Haddad,2022-02-18
+ACC-00634,Pioneer Behavioral Health Practice,"2284 Main Road, Suite 300",Dayton,WI,32262,pioneerbehavioralhealthpractice.example,churned,T. Brooks,2022-11-04
+ACC-00174,Evergreen Dermatology Practice,7070 Pine Street,Salem,ID,35514,evergreendermatologypractice.example,customer,A. Rivera,2022-10-16
+ACC-00277,Ramirez Urgent Care Clinic,"2878 Oak Road, Suite 500",Lexington,CA,69725,www.ramirezurgentcareclinic.example,customer,M. Osei,2023-01-27
+ACC-00618,  Harbor  Cardiology Specialists,5117 Elm Drive,Florence,IN,17600,www.harborcardiologyspecialists.example,churned,P. Novak,2022-02-18
+ACC-00038,"  Petrov  Orthopedics Associates, PLLC",2342 Main St.,Lancaster,AL,14503,,customer,J. Chen,2022-05-07
+ACC-00620,"  Flores  Gastroenterology Physicians, P.C.","7316 Spruce Blvd., Ste. 300",Arlington,VT,98919,FLORESGASTROENTEROLOGYPHYSICIANS.EXAMPLE,churned,T. Brooks,2026-10-17
+ACC-00554,Gateway Physical Therapy Practice Inc.,8125 Maple Drive,Centerville,NH,50591,https://www.gatewayphysicaltherapypractice.example/contact,prospect,P. Novak,2026-07-19
+ACC-00751,"Longview Family Medicine Partners, PLLC","4915 River Blvd., Suite 400",Clinton,TX,71243,https://www.longviewfamilymedicinepartners.example,CUSTOMER,A. Rivera,2022-08-09
+ACC-00128,"Harbor Gastroenterology Group, PLLC",2421 Park Dr.,Centerville,TX,75282,,customer,T. Brooks,2021-12-24
+ACC-00696,"  KEYSTONE  FAMILY MEDICINE GROUP, P.C.","9414 Walnut Rd, Ste. 600",Madison,IA,62543,https://www.keystonefamilymedicinegroup.example,churned,S. Haddad,2024-06-06
+ACC-00886,Beacon Regional Health System 55,68 Hospital Drive,Riverside,AL,38734,healthsystem55.example,prospect,T. Brooks,2024-06-01
+ACC-00684,  Windmill  Urology Associates LLC,8392 SPRUCE DR. STE. 700,Arlington,MA,91759,http://www.windmillurologyassociates.example/,churned,M. Osei,2021-07-15
+ACC-00119,Larkspur Gastroenterology Center,"9799 Spruce Road, Suite 700",Lebanon,ID,36654,www.larkspurgastroenterologycenter.example,customer,S. Haddad,2023-04-28
+ACC-00242,"Foothills Neurology Center, LLC",6342 ELM AVENUE STE. 900,Lancaster,VT,70449,,customer,J. Chen,2022-11-07
+ACC-00698,Hawthorne Urgent Care Group,4153 River Avenue,Bristol,OK,10502,www.hawthorneurgentcaregroup.example,churned,M. Osei,2025-05-22
+ACC-00209,"  Newbridge  Orthopedics Practice, P.C.",9009 WALNUT BLVD. SUITE 500,Lebanon,RI,54639,https://www.newbridgeorthopedicspractice.example,customer,T. Brooks,2022-08-16
+ACC-00766,"Elmhurst Dermatology Group, PLLC","9207 River Ave, Ste. 700",Hamilton,MI,57366,,customer,A. Rivera,2025-04-30
+ACC-00701,Fitzgerald Urology Partners Inc.,4104 Main Blvd.,Manchester,VT,97893,,prospect,J. Chen,2026-10-06
+ACC-00753,TANAKA DERMATOLOGY ASSOCIATES INC.,550 Oak Dr. Ste. 400,Cleveland,GA,81121,,customer,M. Osei,2021-08-17
+ACC-00070,"Quail Dermatology Associates, P.C.",2428 Church Rd Ste. 300,Burlington,PA,16610,https://quaildermatologyassociates.example,customer,P. Novak,2025-06-19
+ACC-00043,Prairie Cardiology Physicians,"6371 Hill Boulevard, Suite 900",Lexington,NJ,54948,,customer,J. Chen,2023-07-10
+ACC-00498,Bennett Eye Care Center,"8027 Washington Road, Suite 100",Cleveland,FL,81583,,prospect,S. Haddad,2024-10-02
+ACC-00504,Whitfield Cardiology Clinic,"4455 Park Boulevard, Suite 600",Cleveland,MT,79416,www.whitfieldcardiologyclinic.example,prospect,S. Haddad,2026-11-02
+ACC-00177,Larkspur Neurology Specialists,4307 Cedar Drive,Lancaster,CA,51813,LARKSPURNEUROLOGYSPECIALISTS.EXAMPLE,customer,A. Rivera,2025-09-14
+ACC-00686,"Southpoint Women's Health Associates, P.C.",4435 WALNUT BOULEVARD,Salem,HI,71634,http://www.southpointwomenshealthassociates.example/,churned,M. Osei,2023-04-04
+ACC-00229,OAKMONT UROLOGY SPECIALISTS INC.,"8656 ELM BLVD., STE. 700",Madison,ID,80248,https://www.oakmonturologyspecialists.example,customer,S. Haddad,2025-04-11
+ACC-00859,Morningside Regional Health System 28,136 Hospital Drive,Jackson,WV,84304,healthsystem28.example,customer,S. Haddad,2022-02-22
+ACC-00481,Blackwell Urgent Care Specialists,"8037 Walnut Street, Suite 300",Fairview,ME,93505,https://blackwellurgentcarespecialists.example,prospect,M. Osei,2026-01-29
+ACC-00688,  Magnolia  Cardiology Specialists,2925 PARK BOULEVARD SUITE 200,Arlington,KS,61022,https://www.magnoliacardiologyspecialists.example/contact,churned,M. Osei,2026-04-14
+ACC-00560,Sagebrush Urology Practice,"9172 Mill Road, Suite 800",Newport,CA,29040,https://www.sagebrushurologypractice.example/contact,prospect,A. Rivera,2024-11-12
+ACC-00369,Nakamura Urology Specialists Inc.,4849 Chestnut Avenue,Arlington,AR,91833,,customer,M. Osei,2026-03-19
+ACC-00529,Obrien Dermatology Specialists,5765 Spruce Drive,Chester,WV,84253,https://www.obriendermatologyspecialists.example/contact,prospect,P. Novak,2023-04-20
+ACC-00120,Coastal Internal Medicine Center,372 Pine Road,Kingston,AZ,06018,COASTALINTERNALMEDICINECENTER.EXAMPLE,customer,T. Brooks,2026-07-29
+ACC-00415,Kingsway Pediatrics Associates,1493 Washington Avenue,Columbia,DE,47890,http://www.kingswaypediatricsassociates.example/,customer,P. Novak,2021-12-04
+ACC-00244,Hawthorne Gastroenterology Group,"2185 Cedar Boulevard, Suite 500",Lebanon,FL,14613,hawthornegastroenterologygroup.example,customer,J. Chen,2022-09-18
+ACC-00205,"Silverlake Ear, Nose & Throat Associates, P.C.",312 Pine Avenue,Bristol,IN,83572,www.silverlakeearnoseandthroatassociates.example,customer,P. Novak,2025-10-20
+ACC-00380,Parkview Urgent Care Physicians,4769 Lake Road,Riverside,RI,86218,PARKVIEWURGENTCAREPHYSICIANS.EXAMPLE,customer,A. Rivera,2025-12-03
+ACC-00371,Brookside Family Medicine Specialists LLC,4976 Church Dr.,Bristol,RI,35244,,customer,M. Osei,2022-05-22
+ACC-00816,Ramirez Urgent Care Partners,439 OAK DRIVE,Jackson,CO,61111,www.ramirezurgentcarepartners.example,customer,A. Rivera,2026-11-14
+ACC-00516,Bennett Urgent Care Physicians,5039 Maple Boulevard,Oxford,TX,89753,,prospect,P. Novak,2024-05-13
+ACC-00007,"Petrov Ear, Nose and Throat Clinic","5666 Walnut Avenue, Suite 900",Lexington,WV,57088,,customer,A. Rivera,2022-11-05
+ACC-00671,Northgate Internal Medicine Specialists,"8798 Washington Avenue, Suite 800",Columbia,TX,98259,,Churned ,M. Osei,2023-07-01
+ACC-00485,"SYCAMORE DERMATOLOGY PHYSICIANS, PLLC","4496 Oak Ave, Suite 900",Auburn,TX,50337,sycamoredermatologyphysicians.example,prospect,P. Novak,2026-05-10
+ACC-00660,Midtown Urgent Care Physicians,9276 Main Drive,Milton,VT,24933,https://www.midtownurgentcarephysicians.example,churned,M. Osei,2022-08-09
+ACC-00841,Juniper Regional Health System 10,479 Hospital Drive,Ashland,MS,20148,https://www.healthsystem10.example/contact,prospect,M. Osei,2025-09-23
+ACC-00215,"Delgado Urology Specialists, P.C.",8126 Pine Street Ste. 200,Springfield,IL,86451,https://www.delgadourologyspecialists.example/contact,customer,P. Novak,2022-01-16
+ACC-00778,"  Thornton  Gastroenterology Practice, P.C.","8926 RIVER DR., STE. 400",Oakland,CO,76649,,prospect,T. Brooks,2021-09-03
+ACC-00364,Union Women's Health Center,384 Church Boulevard,Milton,RI,70628,https://unionwomenshealthcenter.example,customer,S. Haddad,2022-01-20
+ACC-00431,"  SANDSTONE  PEDIATRICS PHYSICIANS, LLC",7688 Spruce Avenue,Newport,NY,62559,https://sandstonepediatricsphysicians.example,customer,J. Chen,2025-01-24
+ACC-00005,"QUAIL FAMILY MEDICINE PARTNERS, LLC",5833 River Ave,Troy,SC,78860,https://quailfamilymedicinepartners.example,customer,S. Haddad,2025-04-16
+ACC-00760,Aspen Urgent Care Physicians Inc.,3702 Hill Rd,Franklin,NJ,39328,https://www.aspenurgentcarephysicians.example/contact,prospect,T. Brooks,2023-10-28
+ACC-00191,Parkview Cardiology Specialists,"5276 Walnut Boulevard, Suite 600",Lancaster,WV,23773,,customer,M. Osei,2022-05-10
+ACC-00825,"Stonebridge Physical Therapy Center, P.C.","1156 Spruce Rd, Ste. 300",Clinton,HI,61344,,prospect,P. Novak,2022-12-20
+ACC-00793,Tanaka Behavioral Health Practice LLC,"6116 Mill Drive, Ste. 800",Oakland,NV,58228,,prospect,A. Rivera,2025-03-14
+ACC-00567,Rosewood Urology Clinic,9977 Hill Avenue,Oxford,CO,52610,https://www.rosewoodurologyclinic.example/contact,prospect,T. Brooks,2022-08-31
+ACC-00324,Petrov Family Medicine Clinic,4817 Mill Boulevard,Riverside,MO,80851,https://petrovfamilymedicineclinic.example,customer,M. Osei,2023-11-17
+ACC-00751,"Longview Family Medicine Partners, PLLC","4915 River Blvd., Suite 400",Clinton,TX,71243,https://www.longviewfamilymedicinepartners.example,CUSTOMER,A. Rivera,2022-08-09
+ACC-00588,Yamamoto Eye Care Physicians,"8325 Maple Street, Suite 900",Lebanon,IA,11743,,prospect,T. Brooks,2022-11-26
+ACC-00226,Rosario Pediatrics Partners,1213 River Boulevard,Clayton,IL,96357,https://rosariopediatricspartners.example,customer,P. Novak,2022-03-17
+ACC-00643,Sycamore Pediatrics Specialists,"6735 Maple Boulevard, Suite 500",Troy,KY,20658,http://www.sycamorepediatricsspecialists.example/,churned,M. Osei,2024-05-27
+ACC-00873,Ramirez Regional Health System 42,628 Hospital Drive,Madison,NM,22338,http://www.healthsystem42.example/,customer,J. Chen,2024-03-17
+ACC-00723,"Jacobs Family Medicine Specialists, P.C.",6417 Spruce Dr.,Riverside,ID,26223,,churned,A. Rivera,2023-05-14
+ACC-00472,Obrien Eye Care Specialists,640 Main Road,Lebanon,TN,69941,OBRIENEYECARESPECIALISTS.EXAMPLE,prospect,S. Haddad,2023-06-04
+ACC-00058,Rosario Physical Therapy Associates,"7695 Park Avenue, Suite 700",Centerville,WI,69983,www.rosariophysicaltherapyassociates.example,customer,S. Haddad,2024-06-29
+ACC-00838,Morningside Regional Health System 7,865 Hospital Drive,Chester,VA,03537,HEALTHSYSTEM7.EXAMPLE,Prospect ,S. Haddad,2025-03-07
+ACC-00273,FOXGLOVE DERMATOLOGY GROUP,4424 Lake Street,Dover,WA,48563,https://foxglovedermatologygroup.example,customer,A. Rivera,2023-07-14
+ACC-00027,"Quail Ear, Nose and Throat Associates","5576 Oak Road, Suite 100",Manchester,MN,97620,,customer,M. Osei,2026-06-22
+ACC-00082,Beacon Dermatology Partners Inc.,2123 Washington Boulevard,Columbia,DE,33968,www.beacondermatologypartners.example,customer,T. Brooks,2022-01-07
+ACC-00398,Nakamura Internal Medicine Associates,3074 Lake Dr. Suite 900,Springfield,HI,57593,https://www.nakamurainternalmedicineassociates.example,customer,M. Osei,2026-11-14
+ACC-00284,"Coastal Ear, Nose and Throat Practice",1201 Walnut Avenue,Florence,ID,29681,COASTALEARNOSEANDTHROATPRACTICE.EXAMPLE,customer,M. Osei,2022-04-06
+ACC-00301,"Highland Eye Care Practice, P.C.","1931 CHESTNUT DR., STE. 800",Kingston,NE,74149,https://www.highlandeyecarepractice.example/contact,customer,S. Haddad,2022-03-06
+ACC-00413,Crossroads Gastroenterology Practice,6396 Spruce Boulevard,Milton,AL,08963,CROSSROADSGASTROENTEROLOGYPRACTICE.EXAMPLE,customer,P. Novak,2024-03-21
+ACC-00876,Kim Regional Health System 45,999 Hospital Drive,Clayton,DE,55539,https://www.healthsystem45.example,customer,A. Rivera,2024-10-04
+ACC-00348,NAKAMURA DERMATOLOGY CENTER INC.,"7134 Main Street, Suite 300",Manchester,MT,86294,http://www.nakamuradermatologycenter.example/,customer,P. Novak,2026-11-01
+ACC-00726,"Millbrook Ear, Nose and Throat Partners, LLC","7524 Washington Avenue, Suite 700",Clinton,KY,09687,,prospect,M. Osei,2022-05-27
+ACC-00088,Northgate Gastroenterology Practice,1031 Lake Road,Jackson,RI,17461,northgategastroenterologypractice.example,customer,P. Novak,2024-02-15
+ACC-00482,"  Prairie  Ear, Nose & Throat Physicians LLC","7186 Spruce Blvd., Ste. 900",Marion,NM,47879,PRAIRIEEARNOSEANDTHROATPHYSICIANS.EXAMPLE,prospect,T. Brooks,2022-01-05
+ACC-00752,"PIONEER EAR, NOSE AND THROAT PARTNERS INC.",5586 River Street Suite 600,Chester,MO,69067,,customer,T. Brooks,2022-12-18
+ACC-00847,Keystone Regional Health System 16,415 Hospital Drive,Fairview,MS,34006,https://www.healthsystem16.example,customer,J. Chen,2026-09-30
+ACC-00722,Petrov Physical Therapy Physicians LLC,3620 Chestnut Dr. Ste. 300,Oakland,WV,85594,,customer,T. Brooks,2025-04-18
+ACC-00509,Oakridge Family Medicine Practice,5203 Chestnut Road,Greenville,RI,01731,OAKRIDGEFAMILYMEDICINEPRACTICE.EXAMPLE,prospect,T. Brooks,2023-07-13
+ACC-00540,Northgate Pediatrics Group,"221 Park Boulevard, Suite 400",Bristol,RI,87099,http://www.northgatepediatricsgroup.example/,prospect,M. Osei,2024-01-28
+ACC-00827,"Lakeside Ear, Nose and Throat Group, PLLC",9948 PARK AVE,Ashland,NE,43211,https://www.lakesideearnoseandthroatgroup.example,churned,S. Haddad,2026-10-31
+ACC-00832,Foothills Regional Health System 1,169 Hospital Drive,Troy,CT,04075,https://www.healthsystem1.example/contact,prospect,A. Rivera,2024-05-09
+ACC-00775,"Larkspur Gastroenterology Practice, LLC","5297 Hill St., Ste. 600",Burlington,TN,34599,,customer,S. Haddad,2021-11-21
+ACC-00648,Aspen Eye Care Partners,9587 Mill Drive,Cleveland,IL,60075,https://www.aspeneyecarepartners.example,churned,P. Novak,2021-07-26
+ACC-00423,LAKESIDE NEUROLOGY SPECIALISTS INC.,"7075 Main Dr., Ste. 800",Dayton,WY,68343,http://www.lakesideneurologyspecialists.example/,customer,S. Haddad,2023-06-06
+ACC-00629,Harbor Pediatrics Physicians,"8396 Washington Drive, Suite 300",Columbia,DC,27477,https://harborpediatricsphysicians.example,churned,P. Novak,2025-06-13
+ACC-00274,Rosewood Neurology Specialists,"3921 Pine Boulevard, Suite 400",Chester,KS,42226,https://www.rosewoodneurologyspecialists.example,customer,S. Haddad,2024-12-21
+ACC-00333,Windmill Behavioral Health Specialists,2858 Park Road,Columbia,MS,53963,www.windmillbehavioralhealthspecialists.example,customer,M. Osei,2023-01-04
+ACC-00295,Elmhurst Neurology Practice,"9883 Lake Boulevard, Suite 600",Clayton,AK,75682,https://www.elmhurstneurologypractice.example/contact,customer,T. Brooks,2026-05-22
+ACC-00003,Pinecrest Urology Center,8543 Mill Street,Springfield,NY,29891,pinecresturologycenter.example,customer,J. Chen,2025-01-05
+ACC-00293,Magnolia Physical Therapy Practice,"212 Maple Street, Suite 900",Marion,MO,40631,https://www.magnoliaphysicaltherapypractice.example,customer,P. Novak,2026-11-14
+ACC-00519,Evergreen Internal Medicine Partners,"920 Hill Boulevard, Suite 900",Columbia,OK,44370,evergreeninternalmedicinepartners.example,prospect,S. Haddad,2024-10-23
+ACC-00772,Millbrook Internal Medicine Partners Inc.,561 Church St.,Hudson,WY,19643,https://www.millbrookinternalmedicinepartners.example/contact,customer,P. Novak,2023-02-08
+ACC-00126,Fitzgerald Dermatology Partners Inc.,3427 PARK DR. STE. 400,Hamilton,NV,56805,,customer,P. Novak,2026-04-26
+ACC-00080,Tamarack Gastroenterology Clinic,"9346 Washington Drive, Suite 900",Bristol,CT,64464,tamarackgastroenterologyclinic.example,customer,M. Osei,2025-04-02
+ACC-00680,Gateway Pediatrics Associates,"2176 Spruce Drive, Suite 200",Lebanon,NV,47954,https://gatewaypediatricsassociates.example,churned,P. Novak,2023-12-07
+ACC-00785,"Pinecrest Neurology Clinic, P.C.","5736 PINE DR., STE. 300",Columbia,CO,99929,,prospect,T. Brooks,2024-08-31
+ACC-00803,"Orchard Behavioral Health Physicians, LLC",3632 ELM AVE,Dover,KS,45897,ORCHARDBEHAVIORALHEALTHPHYSICIANS.EXAMPLE,prospect,T. Brooks,2026-04-24
+ACC-00080,Tamarack Gastroenterology Clinic,"9346 Washington Drive, Suite 900",Bristol,CT,64464,tamarackgastroenterologyclinic.example,customer,M. Osei,2025-04-02
+ACC-00308,Dogwood Women's Health Practice,3412 Hill Avenue,Franklin,NE,11929,https://dogwoodwomenshealthpractice.example,customer,A. Rivera,2025-03-19
+ACC-00438,  FOXGLOVE  GASTROENTEROLOGY PHYSICIANS LLC,6531 Church Street,Franklin,WI,88843,FOXGLOVEGASTROENTEROLOGYPHYSICIANS.EXAMPLE,customer,J. Chen,2026-05-26
+ACC-00755,COASTAL INTERNAL MEDICINE CENTER LLC,372 Pine Road,Kingston,AZ,06018,,Customer ,A. Rivera,2022-06-24
+ACC-00716,Juniper Pediatrics Physicians,"7120 Church Avenue, Ste. 800",Lebanon,NJ,32214,,customer,S. Haddad,2024-01-28
+ACC-00051,Evergreen Behavioral Health Center,"6631 Washington Avenue, Suite 500",Troy,KY,82557,https://evergreenbehavioralhealthcenter.example,customer,A. Rivera,2025-08-28
+ACC-00845,Birchwood Regional Health System 14,483 Hospital Drive,Lancaster,NM,53821,healthsystem14.example,prospect,M. Osei,2022-10-03
+ACC-00396,Lakeside Dermatology Partners,8115 Chestnut Street,Riverside,NM,70485,http://www.lakesidedermatologypartners.example/,customer,P. Novak,2022-08-26
+ACC-00390,Birchwood Orthopedics Partners,"1733 Pine Drive, Suite 500",Centerville,CO,29632,www.birchwoodorthopedicspartners.example,customer,T. Brooks,2022-07-15
+ACC-00836,Sandstone Regional Health System 5,43 Hospital Drive,Ashland,FL,29822,healthsystem5.example,prospect,S. Haddad,2024-11-01
+ACC-00542,Oakmont Gastroenterology Clinic,8752 Mill Street,Bristol,KY,80831,www.oakmontgastroenterologyclinic.example,prospect,T. Brooks,2024-01-09
+ACC-00690,"Birchwood Women's Health Partners, P.C.",815 Maple Ave,Greenville,ID,05548,https://www.birchwoodwomenshealthpartners.example,churned,J. Chen,2023-06-20
+ACC-00256,Eriksen Cardiology Practice,6746 Oak Boulevard,Dayton,MN,61699,https://eriksencardiologypractice.example,customer,J. Chen,2022-05-05
+ACC-00670,Chandra Eye Care Group,"3078 Walnut Road, Suite 600",Dayton,SC,33666,www.chandraeyecaregroup.example,churned,M. Osei,2023-12-21
+ACC-00717,Ridgeline Neurology Clinic LLC,2620 Lake Ave,Monroe,SD,31546,,customer,M. Osei,2026-09-19
+ACC-00165,Coastal Dermatology Center,"4331 Elm Boulevard, Suite 700",Lancaster,VA,97274,,customer,T. Brooks,2021-12-01
+ACC-00585,JACOBS WOMEN'S HEALTH ASSOCIATES LLC,"685 Pine Road, Suite 300",Hamilton,ND,73466,https://www.jacobswomenshealthassociates.example,prospect,M. Osei,2026-01-23
+ACC-00574,Hillcrest Family Medicine Specialists,"6617 Oak Avenue, Suite 700",Oakland,ME,62360,hillcrestfamilymedicinespecialists.example,prospect,A. Rivera,2024-01-15
+ACC-00296,Ramirez Family Medicine Clinic,6266 HILL DR. STE. 600,Franklin,MN,58064,https://ramirezfamilymedicineclinic.example,customer,M. Osei,2022-04-24
+ACC-00047,WESTFIELD CARDIOLOGY PARTNERS INC.,"4686 HILL STREET, STE. 700",Jackson,DC,46077,https://www.westfieldcardiologypartners.example,customer,P. Novak,2023-07-02
+ACC-00713,"Sunrise Gastroenterology Associates, LLC",9823 Maple Road Ste. 600,Chester,AR,98730,sunrisegastroenterologyassociates.example,prospect,T. Brooks,2021-11-16
+ACC-00586,"Tamarack Ear, Nose and Throat Group, P.C.",7047 Spruce St. Ste. 200,Jackson,WI,55571,www.tamarackearnoseandthroatgroup.example,prospect,M. Osei,2025-10-01
+ACC-00852,Whitfield Regional Health System 21,145 Hospital Drive,Lancaster,NJ,41349,healthsystem21.example,prospect,T. Brooks,2021-11-20
+ACC-00619,Gateway Eye Care Partners,5533 Mill Drive,Greenville,ID,49636,https://www.gatewayeyecarepartners.example,churned,T. Brooks,2024-04-11
+ACC-00776,Ridgeline Cardiology Specialists,6881 MAPLE BLVD.,Clinton,AZ,07004,,prospect,S. Haddad,2022-04-15
+ACC-00617,Iverson Gastroenterology Group,6814 Walnut Street,Lexington,TX,35762,https://iversongastroenterologygroup.example,churned,A. Rivera,2025-02-15
+ACC-00001,Eastside Cardiology Associates,"9610 Lake Boulevard, Suite 800",Hudson,NH,17791,https://www.eastsidecardiologyassociates.example/contact,customer,A. Rivera,2026-05-18
+ACC-00437,"Blackwell Ear, Nose and Throat Center","327 Park Boulevard, Suite 900",Columbia,IA,79806,https://www.blackwellearnoseandthroatcenter.example/contact,customer,M. Osei,2023-03-04
+ACC-00788,WINDMILL WOMEN'S HEALTH SPECIALISTS INC.,8920 River Rd,Jackson,TX,75545,,prospect,S. Haddad,2025-07-07
+ACC-00393,Bennett Neurology Associates,2190 Maple Ave,Dayton,VT,91711,https://www.bennettneurologyassociates.example,customer,S. Haddad,2026-08-03
+ACC-00477,"Birchwood Ear, Nose and Throat Associates","5459 Oak Street, Suite 800",Auburn,TX,44085,https://www.birchwoodearnoseandthroatassociates.example/contact,prospect,S. Haddad,2026-04-20
+ACC-00566,"Clearwater Ear, Nose and Throat Practice","4302 Oak Street, Suite 800",Dover,NC,15490,,prospect,M. Osei,2024-03-05
+ACC-00754,Vasquez Internal Medicine Center,9465 Main Blvd. Suite 200,Salem,WA,17440,https://www.vasquezinternalmedicinecenter.example,prospect,A. Rivera,2025-05-20
+ACC-00808,  Newbridge  Behavioral Health Center Inc.,"8641 OAK STREET, SUITE 200",Salem,NY,37796,,prospect,S. Haddad,2025-11-07
+ACC-00719,"Birchwood Behavioral Health Group, P.C.","9421 Washington Ave, Suite 800",Hamilton,OR,14096,,customer,S. Haddad,2022-08-07
+ACC-00095,Keystone Gastroenterology Specialists,5639 Oak Boulevard,Oakland,OK,51245,keystonegastroenterologyspecialists.example,customer,P. Novak,2025-08-26
+ACC-00190,Juniper Pediatrics Physicians,"7120 Church Avenue, Suite 800",Lebanon,NJ,32214,https://juniperpediatricsphysicians.example,customer,M. Osei,2024-04-24
+ACC-00511,Greenfield Cardiology Partners,9373 Hill Boulevard,Oxford,MA,68353,,prospect,M. Osei,2023-11-29
+ACC-00156,  Rosewood  Women's Health Partners Inc.,"1567 Mill Blvd., Ste. 500",Ashland,ME,01884,rosewoodwomenshealthpartners.example,customer,A. Rivera,2025-10-23
+ACC-00313,Moreno Physical Therapy Group,8318 Church Road,Hudson,LA,47728,https://www.morenophysicaltherapygroup.example,customer,P. Novak,2022-01-08
+ACC-00391,Lindqvist Women's Health Specialists,"573 Mill Avenue, Suite 400",Ashland,VA,37100,https://www.lindqvistwomenshealthspecialists.example/contact,customer,S. Haddad,2025-09-06
+ACC-00857,Glenview Regional Health System 26,544 Hospital Drive,Clinton,NC,60286,www.healthsystem26.example,prospect,M. Osei,2023-04-29
+ACC-00790,"  Blackwell  Ear, Nose & Throat Center, PLLC","327 PARK BLVD., STE. 900",Columbia,IA,79806,,prospect,T. Brooks,2022-07-27
+ACC-00796,Abbott Urology Practice,4311 PARK DRIVE,Clinton,KS,39384,,prospect,J. Chen,2021-09-06
+ACC-00419,Keystone Cardiology Associates,5478 Walnut Boulevard,Monroe,SC,25908,http://www.keystonecardiologyassociates.example/,customer,M. Osei,2022-02-19
+ACC-00106,"NAKAMURA PEDIATRICS CENTER, LLC",7651 Lake Blvd.,Newport,ND,31414,https://www.nakamurapediatricscenter.example,customer,S. Haddad,2026-01-17
+ACC-00557,Gallagher Urgent Care Clinic,5929 Chestnut Avenue,Franklin,WY,38885,gallagherurgentcareclinic.example,prospect,A. Rivera,2023-11-15
+ACC-00500,  Thornton  Neurology Partners Inc.,"5536 Main Ave, Ste. 100",Centerville,MN,62696,www.thorntonneurologypartners.example,prospect,A. Rivera,2022-02-27
+ACC-00826,"Liberty Ear, Nose & Throat Practice, LLC",4598 Mill Boulevard Ste. 200,Lexington,NC,51064,,customer,A. Rivera,2024-02-27
+ACC-00281,  SILVERLAKE  BEHAVIORAL HEALTH CENTER,3718 Church Rd Ste. 900,Greenville,NJ,60020,https://www.silverlakebehavioralhealthcenter.example/contact,customer,S. Haddad,2025-09-06
+ACC-00420,Heritage Orthopedics Group,"2500 Cedar Road, Suite 400",Franklin,IL,76946,,customer,T. Brooks,2025-12-28
+ACC-00083,Birchwood Behavioral Health Group,"9421 Washington Avenue, Suite 800",Hamilton,OR,14096,,customer,P. Novak,2025-09-04
+ACC-00621,Silverlake Cardiology Specialists,1878 Park Avenue,Clayton,AL,46086,http://www.silverlakecardiologyspecialists.example/,churned,A. Rivera,2025-07-30
+ACC-00208,"IRONWOOD EYE CARE SPECIALISTS, P.C.",3410 Spruce Ave,Arlington,HI,77589,,customer,T. Brooks,2023-09-03
+ACC-00225,Schwartz Family Medicine Associates,"6856 Washington Avenue, Suite 300",Springfield,IL,66788,https://www.schwartzfamilymedicineassociates.example,customer,A. Rivera,2024-10-17
+ACC-00189,Evergreen Orthopedics Practice,"5271 Elm Street, Suite 600",Columbia,MS,98087,http://www.evergreenorthopedicspractice.example/,customer,P. Novak,2023-07-09
+ACC-00786,"Moreno Pediatrics Physicians, LLC","7625 Chestnut Dr., Ste. 900",Newport,NY,77198,MORENOPEDIATRICSPHYSICIANS.EXAMPLE,churned,A. Rivera,2025-02-22
+ACC-00628,Sycamore Pediatrics Clinic,"8088 Church Road, Suite 900",Clinton,PA,44729,https://sycamorepediatricsclinic.example,churned,J. Chen,2025-11-03
+ACC-00247,Vasquez Urology Partners,"2484 Main Drive, Suite 400",Oxford,VA,04637,https://www.vasquezurologypartners.example,customer,A. Rivera,2023-03-29
+ACC-00694,Clearwater Family Medicine Practice LLC,5138 Mill Avenue Ste. 200,Auburn,NH,96607,www.clearwaterfamilymedicinepractice.example,churned,P. Novak,2022-03-26
+ACC-00033,Aspen Urology Group,"1172 Main Street, Suite 300",Bristol,WV,01643,https://www.aspenurologygroup.example/contact,customer,J. Chen,2022-03-06
+ACC-00178,Sagebrush Women's Health Specialists Inc.,1172 River St. Ste. 400,Franklin,KY,73124,https://www.sagebrushwomenshealthspecialists.example/contact,customer,A. Rivera,2026-10-18
+ACC-00206,Peachtree Behavioral Health Associates,"1418 Mill Street, Suite 700",Lancaster,OK,26794,https://peachtreebehavioralhealthassociates.example,customer,S. Haddad,2023-03-18
+ACC-00287,Fitzgerald Eye Care Group,"6157 Hill Avenue, Suite 500",Clayton,MA,40689,,customer,P. Novak,2022-11-04
+ACC-00514,Patel Internal Medicine Physicians,"3053 Mill Road, Suite 200",Milton,CA,46030,,prospect,T. Brooks,2023-06-09
+ACC-00155,Hawthorne Family Medicine Group LLC,4021 Pine St.,Winchester,AL,78787,,customer,T. Brooks,2025-07-21
+ACC-00040,Midtown Neurology Clinic,"5597 Hill Boulevard, Suite 700",Manchester,MS,09208,MIDTOWNNEUROLOGYCLINIC.EXAMPLE,customer,S. Haddad,2026-01-27
+ACC-00844,Romero Regional Health System 13,518 Hospital Drive,Auburn,AR,44232,https://www.healthsystem13.example/contact,prospect,P. Novak,2024-01-11
+ACC-00452,Elmhurst Eye Care Center,"9707 Oak Street, Suite 200",Greenville,TN,95278,ELMHURSTEYECARECENTER.EXAMPLE,prospect,T. Brooks,2025-04-20
+ACC-00339,Bluegrass Gastroenterology Clinic,"6598 Hill Avenue, Suite 900",Lexington,MS,05990,https://bluegrassgastroenterologyclinic.example,customer,T. Brooks,2026-08-26
+ACC-00658,Stonebridge Dermatology Group Inc.,3040 Pine Ave,Marion,OK,93279,stonebridgedermatologygroup.example,churned,S. Haddad,2024-08-06
+ACC-00104,Vasquez Physical Therapy Clinic,"8274 Elm Road, Suite 500",Burlington,CA,37216,,customer,J. Chen,2022-07-08
+ACC-00132,"Moreno Ear, Nose and Throat Group Inc.","7704 Church Ave, Suite 200",Franklin,AL,95378,MORENOEARNOSEANDTHROATGROUP.EXAMPLE,customer,M. Osei,2022-03-11
+ACC-00745,"Southpoint Pediatrics Practice, LLC","748 WALNUT BLVD., STE. 300",Bristol,MN,67672,southpointpediatricspractice.example,prospect,T. Brooks,2021-07-17
+ACC-00468,Delgado Orthopedics Associates,"407 Park Drive, Suite 200",Columbia,IN,32693,delgadoorthopedicsassociates.example,prospect,M. Osei,2024-02-14
+ACC-00652,Highland Gastroenterology Group,"5054 Park Drive, Suite 300",Monroe,OK,38950,www.highlandgastroenterologygroup.example,churned,A. Rivera,2022-12-14
+ACC-00735,"Delgado Internal Medicine Practice, P.C.",2976 MAIN RD,Oxford,NV,94505,,prospect,P. Novak,2024-11-01
+ACC-00013,"Heritage Behavioral Health Physicians, P.C.","5565 WASHINGTON STREET, STE. 900",Dover,MA,74480,https://www.heritagebehavioralhealthphysicians.example/contact,customer,M. Osei,2024-02-01
+ACC-00759,Millbrook Eye Care Physicians LLC,8164 MILL DR.,Dayton,OH,33851,,customer,S. Haddad,2021-12-11
+ACC-00868,Magnolia Regional Health System 37,352 Hospital Drive,Clinton,IN,38030,www.healthsystem37.example,prospect,A. Rivera,2026-06-05
+ACC-00777,"Highland Eye Care Practice, P.C.",1931 Chestnut Dr. Ste. 800,Kingston,NE,74149,https://highlandeyecarepractice.example,customer,A. Rivera,2023-03-10
+ACC-00870,Nakamura Regional Health System 39,493 Hospital Drive,Florence,OH,40772,https://www.healthsystem39.example/contact,prospect,A. Rivera,2022-04-21
+ACC-00749,Rosewood Eye Care Group,8600 Walnut Ave Suite 300,Oxford,WV,13935,http://www.rosewoodeyecaregroup.example/,customer,J. Chen,2024-06-21
+ACC-00427,Cornerstone Neurology Partners,"3841 Mill Avenue, Suite 500",Chester,KY,12475,cornerstoneneurologypartners.example,Customer ,J. Chen,2022-06-21
+ACC-00829,"EVERGREEN INTERNAL MEDICINE PARTNERS, PLLC","920 HILL BOULEVARD, STE. 900",Columbia,OK,44370,,prospect,P. Novak,2023-04-19
+ACC-00882,Sycamore Regional Health System 51,230 Hospital Drive,Marion,MI,18654,www.healthsystem51.example,customer,M. Osei,2024-11-18
+ACC-00523,"Schwartz Urgent Care Partners, LLC","9392 Maple Rd, Suite 800",Ashland,OR,41753,http://www.schwartzurgentcarepartners.example/,prospect,J. Chen,2024-01-13
+ACC-00352,"  PIONEER  EAR, NOSE & THROAT PARTNERS, LLC",5586 River St. Suite 600,Chester,MO,69067,,customer,M. Osei,2025-09-25
+ACC-00568,Kowalski Behavioral Health Practice,"7290 Lake Road, Suite 800",Dover,FL,17823,https://kowalskibehavioralhealthpractice.example,prospect,M. Osei,2025-03-25
+ACC-00356,Quail Women's Health Center,2439 Park Road,Madison,NM,84794,QUAILWOMENSHEALTHCENTER.EXAMPLE,customer,J. Chen,2021-10-19
+ACC-00137,"Elmhurst Behavioral Health Group, LLC",4585 Spruce Blvd.,Clayton,WY,82312,www.elmhurstbehavioralhealthgroup.example,Customer ,J. Chen,2026-06-23
+ACC-00645,"ORCHARD GASTROENTEROLOGY GROUP, PLLC","9532 OAK DR., STE. 800",Lexington,CA,21328,https://orchardgastroenterologygroup.example,churned,M. Osei,2025-11-29
+ACC-00224,"GOLDBERG DERMATOLOGY CENTER, PLLC",2410 ELM AVENUE STE. 900,Burlington,AK,78933,http://www.goldbergdermatologycenter.example/,customer,J. Chen,2024-10-30
+ACC-00792,Gallagher Orthopedics Center LLC,8504 OAK AVENUE,Newport,IA,73388,,prospect,M. Osei,2024-12-20
+ACC-00824,LAKESIDE DERMATOLOGY PARTNERS,8115 Chestnut St.,Riverside,NM,70485,http://www.lakesidedermatologypartners.example/,customer,A. Rivera,2022-05-31
+ACC-00264,"Abbott Eye Care Group, PLLC",7859 Maple Boulevard Suite 400,Milton,KS,84129,,customer,J. Chen,2024-06-10
+ACC-00196,Willow Dermatology Specialists,7658 Elm Street,Franklin,ND,08463,,customer,P. Novak,2026-09-08
+ACC-00879,Prairie Regional Health System 48,449 Hospital Drive,Oakland,TX,62137,https://www.healthsystem48.example/contact,customer,J. Chen,2025-10-20
+ACC-00558,Kowalski Dermatology Center,5622 Walnut Drive,Chester,SC,14719,https://www.kowalskidermatologycenter.example,prospect,J. Chen,2022-02-10
+ACC-00689,"Pioneer Neurology Partners, LLC",6212 CEDAR DRIVE,Jackson,NE,55715,www.pioneerneurologypartners.example,churned,M. Osei,2023-04-26
+ACC-00521,Aspen Urgent Care Physicians,3702 Hill Road,Franklin,NJ,39328,https://aspenurgentcarephysicians.example,prospect,A. Rivera,2021-10-19
+ACC-00026,Ellison Dermatology Physicians,7169 River Boulevard,Jackson,AK,07756,http://www.ellisondermatologyphysicians.example/,customer,J. Chen,2025-07-01
+ACC-00742,GLENVIEW URGENT CARE SPECIALISTS LLC,9632 Chestnut Rd,Florence,VT,16830,www.glenviewurgentcarespecialists.example,customer,A. Rivera,2021-09-03
+ACC-00862,Birchwood Regional Health System 31,474 Hospital Drive,Chester,RI,64023,https://healthsystem31.example,PROSPECT,P. Novak,2022-01-18
+ACC-00016,Schwartz Women's Health Specialists,7595 Mill Road,Springfield,MS,37176,https://www.schwartzwomenshealthspecialists.example,customer,P. Novak,2026-01-18
+ACC-00522,"Jacobs Ear, Nose and Throat Partners Inc.",7118 Washington Street,Oxford,MT,10285,https://jacobsearnoseandthroatpartners.example,prospect,M. Osei,2026-01-10
+ACC-00353,BLACKWELL NEUROLOGY GROUP,5510 Maple Rd,Lancaster,OH,85030,https://www.blackwellneurologygroup.example,customer,P. Novak,2023-04-02
+ACC-00406,"  DOGWOOD  PHYSICAL THERAPY PRACTICE, LLC","328 PINE ST., STE. 100",Springfield,RI,15275,https://dogwoodphysicaltherapypractice.example,customer,T. Brooks,2025-02-25
+ACC-00697,Gallagher Internal Medicine Specialists,7053 Park Avenue,Hamilton,FL,17373,,churned,T. Brooks,2026-03-05
+ACC-00099,Southpoint Pediatrics Practice,"748 Walnut Boulevard, Suite 300",Bristol,MN,67672,https://www.southpointpediatricspractice.example,customer,J. Chen,2024-12-22
+ACC-00017,"Bennett Ear, Nose and Throat Physicians","1962 River Road, Suite 700",Monroe,AK,86031,http://www.bennettearnoseandthroatphysicians.example/,customer,A. Rivera,2022-04-17
+ACC-00299,Willow Urgent Care Clinic,"597 Elm Boulevard, Suite 600",Winchester,NV,30024,http://www.willowurgentcareclinic.example/,customer,A. Rivera,2021-11-21
+ACC-00761,"ZIMMERMAN ORTHOPEDICS PRACTICE, PLLC",7852 Hill Avenue,Columbia,CA,17749,http://www.zimmermanorthopedicspractice.example/,churned,M. Osei,2023-12-24
+ACC-00291,Underwood Neurology Specialists,3154 Elm Street,Milton,NM,48232,,customer,J. Chen,2023-04-06
+ACC-00019,Magnolia Orthopedics Associates,"2489 Oak Drive, Suite 800",Jackson,MI,80479,magnoliaorthopedicsassociates.example,customer,T. Brooks,2025-01-13
+ACC-00534,Kowalski Physical Therapy Center Inc.,3071 Elm Rd,Chester,IA,37896,https://www.kowalskiphysicaltherapycenter.example,prospect,A. Rivera,2025-05-31
+ACC-00436,"Foothills Women's Health Practice, LLC",9920 Chestnut Street Ste. 700,Springfield,SD,64284,foothillswomenshealthpractice.example,customer,J. Chen,2025-07-01
+ACC-00497,Valley Gastroenterology Physicians LLC,142 RIVER RD,Fairview,SC,55031,www.valleygastroenterologyphysicians.example,prospect,P. Novak,2026-10-15
+ACC-00331,Huang Urology Associates,"5501 Maple Drive, Suite 100",Oxford,IL,37544,https://www.huangurologyassociates.example,customer,T. Brooks,2024-07-31
+ACC-00089,Evergreen Cardiology Center,"6926 Oak Boulevard, Suite 200",Madison,OR,41693,EVERGREENCARDIOLOGYCENTER.EXAMPLE,customer,J. Chen,2021-07-06
+ACC-00059,"Okafor Ear, Nose and Throat Practice LLC",1874 Chestnut Boulevard,Centerville,MI,52767,www.okaforearnoseandthroatpractice.example,customer,S. Haddad,2023-05-21
+ACC-00725,"Cornerstone Ear, Nose and Throat Specialists, P.C.","7522 Oak Dr., Ste. 700",Oakland,MI,92092,,customer,T. Brooks,2021-09-13
+ACC-00607,Jacobs Family Medicine Specialists,6417 Spruce Drive,Riverside,ID,26223,www.jacobsfamilymedicinespecialists.example,churned,A. Rivera,2023-05-12
+ACC-00577,Coastal Urgent Care Clinic,"6417 Cedar Drive, Suite 400",Madison,OH,36945,https://www.coastalurgentcareclinic.example/contact,prospect,P. Novak,2026-03-07
+ACC-00444,FOOTHILLS FAMILY MEDICINE SPECIALISTS LLC,"9923 Park Street, Suite 200",Dayton,SC,08188,https://www.foothillsfamilymedicinespecialists.example,customer,A. Rivera,2024-06-25
+ACC-00455,"  ROMERO  PEDIATRICS CLINIC, LLC",9722 Mill Dr. Ste. 600,Troy,SC,36473,https://www.romeropediatricsclinic.example,prospect,P. Novak,2022-11-24
+ACC-00072,Millbrook Eye Care Center LLC,4077 River Dr.,Centerville,SC,22941,http://www.millbrookeyecarecenter.example/,customer,J. Chen,2023-06-25
+ACC-00349,Thornton Gastroenterology Practice,"8926 River Drive, Suite 400",Oakland,CO,76649,https://www.thorntongastroenterologypractice.example/contact,customer,M. Osei,2023-11-17
+ACC-00881,Harbor Regional Health System 50,111 Hospital Drive,Lebanon,KY,37013,www.healthsystem50.example,customer,M. Osei,2026-07-02
+ACC-00175,"PINECREST ORTHOPEDICS PRACTICE, P.C.","1187 Pine Dr., Suite 100",Franklin,WV,02514,,customer,A. Rivera,2025-03-28
+ACC-00146,Sunrise Cardiology Physicians LLC,4365 Chestnut Street,Bristol,AK,58899,https://www.sunrisecardiologyphysicians.example,customer,T. Brooks,2023-10-24
+ACC-00230,RIVERBEND CARDIOLOGY CENTER LLC,4830 HILL RD STE. 500,Monroe,NY,38213,,customer,P. Novak,2024-06-28
+ACC-00254,Iverson Family Medicine Physicians,6048 Main Road,Chester,ID,32921,www.iversonfamilymedicinephysicians.example,customer,T. Brooks,2026-04-01
+ACC-00280,"Iverson Ear, Nose and Throat Associates",509 Walnut Drive,Clayton,HI,35274,http://www.iversonearnoseandthroatassociates.example/,customer,J. Chen,2023-04-20
+ACC-00654,Gallagher Urgent Care Associates,"8026 Lake Drive, Suite 300",Milton,UT,15723,https://gallagherurgentcareassociates.example,churned,S. Haddad,2021-07-12
+ACC-00107,Orchard Eye Care Physicians,"9091 Lake Street, Suite 900",Manchester,KY,42123,https://orchardeyecarephysicians.example,customer,M. Osei,2021-10-16
+ACC-00768,"Windmill Pediatrics Group, LLC",3868 Main Dr.,Clayton,FL,24999,,Customer ,A. Rivera,2024-07-28
+ACC-00133,"ANDERSEN NEUROLOGY CENTER, P.C.",8761 Spruce Drive Ste. 100,Riverside,PA,47531,,customer,M. Osei,2022-08-18
+ACC-00337,Kim Orthopedics Clinic,"5175 Lake Boulevard, Suite 800",Milton,OR,54508,www.kimorthopedicsclinic.example,customer,S. Haddad,2026-03-26
+ACC-00446,Pinecrest Urgent Care Specialists,"8329 Elm Avenue, Suite 100",Georgetown,TX,58600,www.pinecresturgentcarespecialists.example,customer,T. Brooks,2022-10-25
+ACC-00441,Vasquez Neurology Physicians,5261 Mill Street,Manchester,CO,97415,vasquezneurologyphysicians.example,customer,T. Brooks,2021-09-14
+ACC-00663,Ridgeline Internal Medicine Partners,"3387 Lake Boulevard, Suite 400",Centerville,ID,05712,https://www.ridgelineinternalmedicinepartners.example/contact,churned,M. Osei,2024-08-28
+ACC-00021,Foxglove Pediatrics Associates,"3107 Park Street, Suite 700",Lebanon,HI,05083,https://www.foxglovepediatricsassociates.example,customer,S. Haddad,2023-02-22
+ACC-00460,"Canyon Internal Medicine Specialists, PLLC",3154 Church St.,Milton,SD,01388,canyoninternalmedicinespecialists.example,prospect,S. Haddad,2024-02-14
+ACC-00764,THORNTON FAMILY MEDICINE PARTNERS INC.,4633 CEDAR AVE,Florence,CT,03042,https://www.thorntonfamilymedicinepartners.example/contact,prospect,P. Novak,2024-01-11
+ACC-00087,"Westfield Ear, Nose and Throat Associates","3611 Mill Street, Suite 900",Burlington,CT,12169,https://www.westfieldearnoseandthroatassociates.example,customer,J. Chen,2021-10-22
+ACC-00831,Sagebrush Regional Health System 0,604 Hospital Drive,Columbia,CT,74251,healthsystem0.example,customer,T. Brooks,2022-11-21
+ACC-00839,Hillcrest Regional Health System 8,191 Hospital Drive,Clayton,NY,30345,www.healthsystem8.example,customer,A. Rivera,2026-07-07
+ACC-00580,Nakamura Pediatrics Practice,"2205 Cedar Street, Suite 100",Ashland,AK,72079,nakamurapediatricspractice.example,prospect,T. Brooks,2025-03-05
+ACC-00563,Parkview Orthopedics Specialists,"9269 Cedar Drive, Suite 800",Franklin,CA,31908,www.parkvieworthopedicsspecialists.example,prospect,P. Novak,2026-07-01
+ACC-00729,"Sandstone Pediatrics Physicians, P.C.",7688 Spruce Ave,Newport,NY,62559,,customer,J. Chen,2025-07-22
+ACC-00130,Pioneer Women's Health Center,574 Maple Boulevard,Lexington,MI,49632,PIONEERWOMENSHEALTHCENTER.EXAMPLE,customer,T. Brooks,2026-08-25
+ACC-00417,"Huang Orthopedics Partners, P.C.",3245 Mill Blvd. Ste. 200,Monroe,AZ,23599,www.huangorthopedicspartners.example,customer,J. Chen,2024-11-08
+ACC-00595,Chandra Women's Health Specialists,"6319 Church Boulevard, Suite 900",Winchester,MS,51842,https://chandrawomenshealthspecialists.example,prospect,T. Brooks,2022-05-30
+ACC-00449,SUMMIT ORTHOPEDICS GROUP,"9357 Park Rd, Ste. 600",Arlington,MT,84381,,customer,T. Brooks,2024-12-31
+ACC-00297,Canyon Pediatrics Clinic,9957 Main Street,Troy,WV,34896,,customer,J. Chen,2021-09-19
+ACC-00665,  Zimmerman  Family Medicine Clinic LLC,470 Church Street,Burlington,WA,32471,ZIMMERMANFAMILYMEDICINECLINIC.EXAMPLE,churned,S. Haddad,2025-03-28
+ACC-00683,  Romero  Pediatrics Associates LLC,9210 Main Dr. Ste. 700,Riverside,MN,21181,romeropediatricsassociates.example,churned,S. Haddad,2022-02-20
+ACC-00851,Willow Regional Health System 20,37 Hospital Drive,Florence,MT,61370,http://www.healthsystem20.example/,prospect,J. Chen,2022-05-03
+ACC-00214,Magnolia Women's Health Practice,"2671 Lake Road, Suite 900",Hudson,WV,61321,magnoliawomenshealthpractice.example,customer,S. Haddad,2022-08-04
+ACC-00317,GLENVIEW ORTHOPEDICS SPECIALISTS,9229 Washington Blvd.,Auburn,MI,77729,,customer,P. Novak,2021-08-08
+ACC-00779,"Harbor Pediatrics Physicians, PLLC","8396 Washington Dr., Ste. 300",Columbia,DC,27477,https://harborpediatricsphysicians.example,churned,T. Brooks,2026-04-22
+ACC-00103,"SOUTHPOINT UROLOGY GROUP, P.C.",7879 Elm Rd Ste. 300,Winchester,ND,86259,http://www.southpointurologygroup.example/,customer,P. Novak,2024-10-10
+ACC-00044,Eastside Eye Care Partners,"6420 Mill Street, Suite 800",Auburn,CT,72872,EASTSIDEEYECAREPARTNERS.EXAMPLE,customer,S. Haddad,2025-11-12
+ACC-00152,Evergreen Orthopedics Clinic,"3071 Maple Drive, Suite 900",Fairview,LA,88540,evergreenorthopedicsclinic.example,customer,P. Novak,2024-07-26
+ACC-00702,Goldberg Dermatology Center Inc.,"2410 Elm Ave, Ste. 900",Burlington,AK,78933,,prospect,A. Rivera,2025-10-17
+ACC-00525,Valley Neurology Specialists,"1726 Park Boulevard, Suite 700",Arlington,CA,08410,,prospect,M. Osei,2024-04-28
+ACC-00502,Greenfield Neurology Physicians,"9676 Chestnut Street, Suite 300",Jackson,CT,87698,http://www.greenfieldneurologyphysicians.example/,prospect,A. Rivera,2023-10-21
+ACC-00127,Abbott Eye Care Center,458 Washington Street,Cleveland,MN,58938,,customer,T. Brooks,2023-05-22
+ACC-00600,Gateway Dermatology Specialists,1348 Main Dr. Ste. 900,Florence,ID,59329,www.gatewaydermatologyspecialists.example,prospect,T. Brooks,2023-09-24
+ACC-00854,Pioneer Regional Health System 23,25 Hospital Drive,Florence,MI,94307,http://www.healthsystem23.example/,prospect,S. Haddad,2022-11-02
+ACC-00067,Castillo Urgent Care Clinic,"7860 Park Boulevard, Suite 800",Auburn,CO,37047,https://www.castillourgentcareclinic.example/contact,customer,S. Haddad,2022-12-26
+ACC-00218,Dogwood Eye Care Physicians,6270 Park Drive,Cleveland,IA,43194,DOGWOODEYECAREPHYSICIANS.EXAMPLE,customer,S. Haddad,2023-12-27
+ACC-00555,Kowalski Cardiology Clinic,7336 Main Avenue,Clinton,IN,21595,www.kowalskicardiologyclinic.example,prospect,S. Haddad,2025-12-09
+ACC-00429,Huang Urgent Care Partners,"1313 Park Avenue, Suite 900",Georgetown,UT,49913,https://www.huangurgentcarepartners.example/contact,customer,A. Rivera,2023-11-09
+ACC-00310,Westfield Eye Care Group,5212 Mill Drive,Manchester,DC,34269,westfieldeyecaregroup.example,customer,P. Novak,2026-06-14
+ACC-00679,"Timberline Behavioral Health Associates, PLLC",5405 MAPLE RD SUITE 700,Kingston,MO,10948,https://timberlinebehavioralhealthassociates.example,churned,A. Rivera,2024-06-08
+ACC-00117,Newbridge Orthopedics Center,"4700 River Street, Suite 100",Winchester,AR,56869,www.newbridgeorthopedicscenter.example,customer,T. Brooks,2022-03-14
+ACC-00557,Gallagher Urgent Care Clinic,5929 Chestnut Avenue,Franklin,WY,38885,gallagherurgentcareclinic.example,prospect,A. Rivera,2023-11-15
+ACC-00782,Ironwood Cardiology Partners Inc.,5157 Hill Ave Suite 800,Madison,WI,78592,,customer,M. Osei,2023-11-29
+ACC-00458,Eriksen Pediatrics Clinic,5301 River Boulevard,Burlington,WV,56259,https://eriksenpediatricsclinic.example,prospect,T. Brooks,2021-10-17
+ACC-00252,Hoffman Pediatrics Center,1024 Chestnut Avenue,Jackson,LA,95675,hoffmanpediatricscenter.example,customer,J. Chen,2024-09-03
+ACC-00552,Southpoint Women's Health Physicians,"6144 Chestnut Street, Suite 500",Arlington,IL,53350,www.southpointwomenshealthphysicians.example,prospect,A. Rivera,2023-04-11
+ACC-00060,Crossroads Behavioral Health Partners,"6553 Pine Avenue, Suite 500",Auburn,IL,21520,https://www.crossroadsbehavioralhealthpartners.example/contact,customer,P. Novak,2025-11-28
+ACC-00325,"  Windmill  Urology Practice, P.C.",9290 MAIN ST.,Troy,MN,77269,WINDMILLUROLOGYPRACTICE.EXAMPLE,customer,A. Rivera,2025-01-10
+ACC-00202,"LIGHTHOUSE GASTROENTEROLOGY SPECIALISTS, PLLC",6399 Lake Avenue,Marion,TX,25755,www.lighthousegastroenterologyspecialists.example,customer,T. Brooks,2024-09-01
+ACC-00253,VASQUEZ NEUROLOGY PARTNERS,3272 PARK AVENUE,Lexington,IA,52158,,customer,A. Rivera,2023-02-20
+ACC-00887,Kim Regional Health System 56,505 Hospital Drive,Lexington,PA,44712,HEALTHSYSTEM56.EXAMPLE,prospect,J. Chen,2025-08-18
+ACC-00294,Timberline Eye Care Clinic Inc.,3450 MAIN AVE,Kingston,PA,32619,www.timberlineeyecareclinic.example,customer,A. Rivera,2023-09-27
+ACC-00569,Cornerstone Pediatrics Partners,"2310 Chestnut Street, Suite 600",Lexington,FL,52054,https://www.cornerstonepediatricspartners.example,prospect,J. Chen,2022-10-27
+ACC-00354,Nakamura Orthopedics Specialists,"2301 Chestnut Street, Suite 400",Troy,MN,47032,NAKAMURAORTHOPEDICSSPECIALISTS.EXAMPLE,customer,J. Chen,2024-12-07
+ACC-00183,Andersen Women's Health Associates,"5167 Lake Street, Suite 300",Springfield,GA,65566,ANDERSENWOMENSHEALTHASSOCIATES.EXAMPLE,customer,T. Brooks,2021-09-19
+ACC-00300,Millbrook Internal Medicine Partners,561 Church Street,Hudson,WY,19643,,customer,T. Brooks,2022-04-04
+ACC-00032,Heritage Women's Health Practice,"9962 Main Road, Suite 200",Salem,ME,10181,heritagewomenshealthpractice.example,Customer ,P. Novak,2025-07-01
+ACC-00399,Willow Pediatrics Physicians,"8692 Elm Drive, Suite 800",Springfield,TX,48478,http://www.willowpediatricsphysicians.example/,customer,J. Chen,2021-09-05
+ACC-00704,"Iverson Physical Therapy Practice, LLC",9777 Church Rd Ste. 100,Fairview,TX,75385,,customer,J. Chen,2025-08-15
+ACC-00298,"  Sullivan  Internal Medicine Clinic, PLLC","9247 Elm Dr., Ste. 900",Salem,OK,61901,SULLIVANINTERNALMEDICINECLINIC.EXAMPLE,customer,T. Brooks,2021-09-16
+ACC-00817,"REDWOOD UROLOGY PHYSICIANS, P.C.",7486 River Blvd.,Greenville,NJ,00570,http://www.redwoodurologyphysicians.example/,customer,A. Rivera,2025-05-30
+ACC-00848,Sullivan Regional Health System 17,93 Hospital Drive,Columbia,OR,09963,healthsystem17.example,customer,A. Rivera,2024-01-28
+ACC-00757,"Aspen Urology Group, LLC","1172 Main St., Ste. 300",Bristol,WV,01643,ASPENUROLOGYGROUP.EXAMPLE,customer,A. Rivera,2023-09-05
+ACC-00012,FOXGLOVE UROLOGY GROUP LLC,5529 HILL DR. STE. 800,Lexington,MD,30077,,customer,S. Haddad,2021-11-23
+ACC-00306,"Nguyen Internal Medicine Partners, P.C.",2967 MAPLE DR. STE. 400,Centerville,WV,42900,www.nguyeninternalmedicinepartners.example,customer,S. Haddad,2024-06-01
+ACC-00721,"HILLCREST PEDIATRICS CENTER, LLC","5235 Mill Road, Ste. 500",Bristol,TN,73703,,prospect,T. Brooks,2024-06-03
+ACC-00090,Hoffman Neurology Center,1888 Cedar Avenue,Burlington,MO,97475,https://www.hoffmanneurologycenter.example,customer,S. Haddad,2024-09-26
+ACC-00880,Blackwell Regional Health System 49,409 Hospital Drive,Marion,MN,81083,https://healthsystem49.example,prospect,S. Haddad,2023-03-14
+ACC-00861,Clearwater Regional Health System 30,664 Hospital Drive,Madison,PA,59758,https://www.healthsystem30.example,customer,A. Rivera,2023-10-19
+ACC-00029,Cornerstone Physical Therapy Practice,6200 Lake Street,Burlington,NM,96143,https://www.cornerstonephysicaltherapypractice.example,customer,A. Rivera,2025-11-08
+ACC-00599,Eriksen Pediatrics Practice,"7070 Pine Boulevard, Suite 400",Springfield,TX,06761,www.eriksenpediatricspractice.example,prospect,J. Chen,2025-09-06
+ACC-00783,Zimmerman Pediatrics Center,"2930 Chestnut Rd, Ste. 800",Newport,IA,62048,ZIMMERMANPEDIATRICSCENTER.EXAMPLE,customer,A. Rivera,2022-04-17
+ACC-00535,Vasquez Urology Associates,"5788 Spruce Boulevard, Suite 600",Springfield,MT,64752,,prospect,J. Chen,2021-07-06
+ACC-00527,Foothills Urgent Care Practice Inc.,"3638 Washington Street, Ste. 100",Lebanon,NV,54833,FOOTHILLSURGENTCAREPRACTICE.EXAMPLE,prospect,S. Haddad,2024-09-14
+ACC-00263,Hillcrest Physical Therapy Center,"4565 Walnut Avenue, Suite 500",Lancaster,KS,09963,http://www.hillcrestphysicaltherapycenter.example/,customer,M. Osei,2023-11-17
+ACC-00823,Cedar Orthopedics Practice LLC,"9116 Cedar Boulevard, Suite 200",Greenville,AK,30771,www.cedarorthopedicspractice.example,prospect,J. Chen,2026-04-17
+ACC-00181,  Longview  Orthopedics Associates LLC,1102 Pine Street,Salem,TN,11858,www.longvieworthopedicsassociates.example,customer,J. Chen,2021-08-21
+ACC-00257,Lighthouse Women's Health Associates,8683 Elm Avenue,Clinton,MI,78227,https://www.lighthousewomenshealthassociates.example/contact,customer,T. Brooks,2026-08-27
+ACC-00113,"Prairie Orthopedics Specialists, P.C.",7234 Main Avenue Ste. 100,Salem,CA,57250,prairieorthopedicsspecialists.example,customer,A. Rivera,2023-12-30
+ACC-00094,Sagebrush Urgent Care Associates,5538 Main Street,Newport,DE,91646,,customer,T. Brooks,2024-12-07
+ACC-00508,Okafor Internal Medicine Physicians,"877 Park Street, Suite 900",Marion,OH,08573,okaforinternalmedicinephysicians.example,prospect,A. Rivera,2022-09-24
+ACC-00036,Patel Neurology Group,9574 Mill Boulevard,Salem,VT,35386,http://www.patelneurologygroup.example/,customer,A. Rivera,2021-10-30
+ACC-00524,"Silverlake Behavioral Health Specialists, PLLC","9374 Mill Rd, Ste. 700",Fairview,GA,32733,SILVERLAKEBEHAVIORALHEALTHSPECIALISTS.EXAMPLE,prospect,M. Osei,2021-12-29
+ACC-00302,"  Longview  Family Medicine Partners, P.C.","4915 RIVER BOULEVARD, STE. 400",Clinton,TX,71243,http://www.longviewfamilymedicinepartners.example/,customer,J. Chen,2023-04-25
+ACC-00646,Riverbend Behavioral Health Specialists,"9892 Elm Drive, Suite 400",Lebanon,CA,08348,https://www.riverbendbehavioralhealthspecialists.example,churned,S. Haddad,2023-11-07
+ACC-00657,Redwood Cardiology Specialists,"1929 River Road, Suite 800",Clayton,OK,40273,REDWOODCARDIOLOGYSPECIALISTS.EXAMPLE,churned,J. Chen,2022-07-25
+ACC-00773,"  Hillcrest  Physical Therapy Center, LLC",4565 WALNUT AVENUE STE. 500,Lancaster,KS,09963,hillcrestphysicaltherapycenter.example,customer,S. Haddad,2022-09-18
+ACC-00285,Brookside Eye Care Group,"1222 Main Avenue, Suite 400",Lancaster,PA,05710,,customer,T. Brooks,2023-10-04
+ACC-00124,  Ramirez  Urgent Care Specialists LLC,4553 Pine St.,Lancaster,HI,90467,RAMIREZURGENTCARESPECIALISTS.EXAMPLE,customer,J. Chen,2025-09-04
+ACC-00546,Patel Neurology Clinic,8756 River Boulevard,Franklin,MO,63714,http://www.patelneurologyclinic.example/,prospect,P. Novak,2024-04-13
+ACC-00818,Quail Internal Medicine Associates,6191 Oak Ave Ste. 100,Bristol,MO,12587,https://quailinternalmedicineassociates.example,Prospect ,J. Chen,2022-03-12
+ACC-00228,Kingsway Urgent Care Group,"8643 River Road, Suite 700",Troy,NY,03304,https://www.kingswayurgentcaregroup.example/contact,customer,J. Chen,2025-08-06
+ACC-00507,Orchard Physical Therapy Practice,"176 Maple Drive, Suite 500",Burlington,IA,20118,orchardphysicaltherapypractice.example,prospect,M. Osei,2025-07-21
+ACC-00077,Patel Gastroenterology Physicians,"3670 River Road, Suite 300",Lexington,AR,80526,https://www.patelgastroenterologyphysicians.example/contact,customer,T. Brooks,2022-06-12
+ACC-00064,Bluegrass Women's Health Center,2150 Elm Drive,Franklin,VA,99735,BLUEGRASSWOMENSHEALTHCENTER.EXAMPLE,customer,P. Novak,2025-07-10
+ACC-00734,ROSARIO INTERNAL MEDICINE GROUP,856 MAPLE RD STE. 800,Burlington,NE,60619,www.rosariointernalmedicinegroup.example,customer,P. Novak,2026-09-10
+ACC-00056,"Foxglove Ear, Nose and Throat Center","4748 Hill Road, Suite 200",Oakland,IA,66526,foxgloveearnoseandthroatcenter.example,customer,M. Osei,2022-02-26
+ACC-00425,"Flores Neurology Partners, PLLC",1378 Main Rd Ste. 100,Clayton,NH,50971,,customer,S. Haddad,2022-09-29
+ACC-00653,KIM GASTROENTEROLOGY SPECIALISTS INC.,7246 CHESTNUT BLVD.,Cleveland,MI,60484,kimgastroenterologyspecialists.example,churned,P. Novak,2022-11-05
+ACC-00633,"  Oakmont  Dermatology Practice, LLC",7927 MILL ST. SUITE 400,Franklin,WA,49781,OAKMONTDERMATOLOGYPRACTICE.EXAMPLE,churned,A. Rivera,2023-02-09
+ACC-00625,"PATEL PHYSICAL THERAPY PRACTICE, P.C.",2469 CEDAR RD,Arlington,MI,36743,www.patelphysicaltherapypractice.example,CHURNED,T. Brooks,2023-05-30
+ACC-00800,"NORTHGATE DERMATOLOGY CENTER, PLLC",7828 Oak Street,Winchester,TX,02860,http://www.northgatedermatologycenter.example/,churned,J. Chen,2025-11-26
+ACC-00593,"DOGWOOD EAR, NOSE AND THROAT GROUP, LLC",1420 Pine Road Ste. 300,Florence,MA,70668,dogwoodearnoseandthroatgroup.example,prospect,S. Haddad,2023-05-12
+ACC-00664,"Patel Orthopedics Partners, LLC",9405 Washington Ave,Greenville,CO,41038,http://www.patelorthopedicspartners.example/,Churned ,J. Chen,2025-11-13
+ACC-00474,"Lighthouse Pediatrics Partners, PLLC",4214 Washington St.,Columbia,MI,97777,lighthousepediatricspartners.example,prospect,J. Chen,2026-07-11
+ACC-00367,Huang Family Medicine Practice,"311 Mill Drive, Suite 900",Salem,LA,75253,https://www.huangfamilymedicinepractice.example/contact,customer,T. Brooks,2026-05-26
+ACC-00631,QUAIL WOMEN'S HEALTH SPECIALISTS,"1720 Walnut Boulevard, Ste. 900",Springfield,TN,83097,http://www.quailwomenshealthspecialists.example/,churned,J. Chen,2025-02-07
+ACC-00212,Greenfield Women's Health Group,2211 Church Boulevard,Newport,SC,55769,https://www.greenfieldwomenshealthgroup.example/contact,customer,J. Chen,2026-09-22
+ACC-00324,Petrov Family Medicine Clinic,4817 Mill Boulevard,Riverside,MO,80851,https://petrovfamilymedicineclinic.example,customer,M. Osei,2023-11-17
+ACC-00849,Chandra Regional Health System 18,647 Hospital Drive,Arlington,DE,00864,HEALTHSYSTEM18.EXAMPLE,customer,A. Rivera,2024-12-30
+ACC-00388,Dogwood Women's Health Group LLC,8063 PARK AVE SUITE 400,Burlington,OR,93297,,customer,T. Brooks,2021-10-23
+ACC-00316,Larkspur Eye Care Partners,"4179 Cedar Boulevard, Suite 100",Columbia,NE,94629,https://larkspureyecarepartners.example,customer,P. Novak,2026-09-04
+ACC-00357,Jacobs Cardiology Group,"8469 Chestnut Road, Suite 700",Centerville,HI,64289,http://www.jacobscardiologygroup.example/,customer,T. Brooks,2022-06-18
+ACC-00389,Cornerstone Physical Therapy Group,"7273 Chestnut Street, Suite 600",Columbia,NC,70593,,customer,M. Osei,2023-03-22
+ACC-00172,Newbridge Behavioral Health Specialists,3519 Washington Road,Monroe,VT,34298,http://www.newbridgebehavioralhealthspecialists.example/,customer,T. Brooks,2024-09-11
+ACC-00213,Kowalski Pediatrics Partners,"401 River Drive, Suite 800",Bristol,OK,71169,http://www.kowalskipediatricspartners.example/,customer,T. Brooks,2024-01-02
+ACC-00409,Quail Cardiology Partners,4284 Church Avenue,Dover,IL,53080,www.quailcardiologypartners.example,customer,M. Osei,2022-02-21
+ACC-00066,ERIKSEN EYE CARE PARTNERS LLC,"4094 MAIN AVE, STE. 400",Lexington,OK,18282,erikseneyecarepartners.example,customer,T. Brooks,2024-11-17
+ACC-00063,Longview Eye Care Clinic,"5336 Walnut Street, Suite 600",Burlington,KS,61857,https://www.longvieweyecareclinic.example,Customer ,J. Chen,2024-10-26
+ACC-00198,"TIMBERLINE DERMATOLOGY PHYSICIANS, LLC","2367 Pine Blvd., Ste. 600",Fairview,MD,44704,https://timberlinedermatologyphysicians.example,customer,S. Haddad,2021-12-30
+ACC-00478,Crossroads Urgent Care Center,161 River Boulevard,Bristol,AR,57318,crossroadsurgentcarecenter.example,prospect,M. Osei,2024-07-22
+ACC-00843,Brookside Regional Health System 12,635 Hospital Drive,Dayton,DC,47828,https://www.healthsystem12.example/contact,customer,T. Brooks,2022-09-28
+ACC-00863,Longview Regional Health System 32,255 Hospital Drive,Dover,IL,47806,http://www.healthsystem32.example/,prospect,A. Rivera,2025-05-11
+ACC-00151,Ridgeline Neurology Group,6168 Mill Street,Fairview,MS,91039,www.ridgelineneurologygroup.example,customer,M. Osei,2026-06-12
+ACC-00872,Harbor Regional Health System 41,105 Hospital Drive,Oakland,ID,11425,https://healthsystem41.example,customer,P. Novak,2023-02-21
+ACC-00025,Millbrook Dermatology Associates,6036 Mill Road,Lancaster,NE,66069,millbrookdermatologyassociates.example,customer,M. Osei,2026-07-18
+ACC-00238,Schwartz Family Medicine Center,7671 Church Drive,Milton,MN,87452,https://www.schwartzfamilymedicinecenter.example,customer,A. Rivera,2025-05-01
+ACC-00644,"  Zimmerman  Orthopedics Practice, PLLC",7852 Hill Ave,Columbia,CA,17749,https://zimmermanorthopedicspractice.example,churned,P. Novak,2024-06-19
+ACC-00581,Delgado Gastroenterology Group Inc.,4682 Church St.,Milton,VA,08316,www.delgadogastroenterologygroup.example,prospect,P. Novak,2024-07-14
+ACC-00076,Eastside Urology Group,4420 Washington Boulevard,Florence,NJ,59616,https://eastsideurologygroup.example,customer,A. Rivera,2025-02-03
+ACC-00466,Lindqvist Behavioral Health Group,"7686 Maple Drive, Suite 700",Chester,NC,18076,lindqvistbehavioralhealthgroup.example,prospect,M. Osei,2022-03-21
+ACC-00075,"Southpoint Internal Medicine Specialists, P.C.","3313 Spruce St., Suite 100",Hamilton,ID,07532,www.southpointinternalmedicinespecialists.example,customer,J. Chen,2024-11-21
+ACC-00260,"Cedar Internal Medicine Group, PLLC","6711 Park Avenue, Ste. 300",Ashland,NV,99055,http://www.cedarinternalmedicinegroup.example/,customer,S. Haddad,2024-12-26
+ACC-00706,LIGHTHOUSE PEDIATRICS PARTNERS INC.,4214 Washington Street,Columbia,MI,97777,www.lighthousepediatricspartners.example,prospect,J. Chen,2024-06-03
+ACC-00243,Ridgeline Urology Physicians,"1378 Elm Drive, Suite 900",Chester,NV,37965,http://www.ridgelineurologyphysicians.example/,customer,T. Brooks,2025-02-08
+ACC-00572,"Parkview Ear, Nose and Throat Physicians",6936 Spruce Road,Salem,MI,33163,https://www.parkviewearnoseandthroatphysicians.example/contact,prospect,S. Haddad,2024-03-15
+ACC-00675,Riverbend Dermatology Associates Inc.,3480 Cedar Dr. Ste. 200,Kingston,MS,84464,,churned,J. Chen,2026-07-06
+ACC-00412,"GATEWAY EAR, NOSE & THROAT ASSOCIATES LLC","5765 CHURCH BLVD., SUITE 600",Fairview,DC,08294,GATEWAYEARNOSEANDTHROATASSOCIATES.EXAMPLE,customer,A. Rivera,2026-01-20
+ACC-00483,Dogwood Urology Partners,"5936 Chestnut St., Ste. 300",Oakland,MO,49119,https://www.dogwoodurologypartners.example/contact,prospect,P. Novak,2026-08-17
+ACC-00539,Yamamoto Physical Therapy Center,7166 Walnut Boulevard,Milton,MD,71328,https://www.yamamotophysicaltherapycenter.example/contact,prospect,S. Haddad,2023-01-01
+ACC-00661,Timberline Physical Therapy Practice,2293 SPRUCE DR.,Jackson,GA,14093,,churned,P. Novak,2024-08-31
+ACC-00461,Midtown Gastroenterology Center,"8983 River Street, Suite 300",Lancaster,MA,05072,www.midtowngastroenterologycenter.example,prospect,A. Rivera,2024-10-09
+ACC-00708,NEWBRIDGE BEHAVIORAL HEALTH SPECIALISTS,3519 Washington Rd,Monroe,VT,34298,http://www.newbridgebehavioralhealthspecialists.example/,Customer ,M. Osei,2022-04-22
+ACC-00641,Ridgeline Neurology Partners,"656 Elm Avenue, Suite 500",Manchester,SD,98175,https://www.ridgelineneurologypartners.example/contact,churned,A. Rivera,2025-07-19
+ACC-00271,Highland Urology Clinic,"8393 River Boulevard, Suite 100",Georgetown,IA,95158,http://www.highlandurologyclinic.example/,customer,T. Brooks,2024-10-07
+ACC-00201,Keystone Behavioral Health Group Inc.,4317 Chestnut St.,Jackson,NM,22728,https://www.keystonebehavioralhealthgroup.example,customer,P. Novak,2024-04-24
+ACC-00630,Vasquez Internal Medicine Practice LLC,"463 Pine Dr., Ste. 300",Florence,NV,91778,https://www.vasquezinternalmedicinepractice.example/contact,churned,T. Brooks,2024-06-19
+ACC-00807,Northgate Cardiology Physicians,"729 Washington Street, Ste. 600",Franklin,TN,24748,https://www.northgatecardiologyphysicians.example,customer,T. Brooks,2024-07-16
+ACC-00319,Gallagher Gastroenterology Physicians,"8128 Mill Boulevard, Suite 100",Columbia,NV,40939,https://gallaghergastroenterologyphysicians.example,customer,J. Chen,2023-10-05
+ACC-00813,  LARKSPUR  EYE CARE PARTNERS INC.,4179 CEDAR BLVD. SUITE 100,Columbia,NE,94629,http://www.larkspureyecarepartners.example/,prospect,M. Osei,2021-07-18
+ACC-00791,Parkview Women's Health Specialists LLC,6733 Maple Drive,Oakland,VA,41513,,customer,S. Haddad,2024-09-03
+ACC-00810,Rosewood Neurology Specialists,3921 Pine Blvd. Ste. 400,Chester,KS,42226,,prospect,A. Rivera,2023-07-18
+ACC-00147,Foothills Orthopedics Partners,2755 Spruce Drive,Oxford,CO,76799,https://www.foothillsorthopedicspartners.example/contact,customer,P. Novak,2024-11-16
+ACC-00251,Maplewood Pediatrics Physicians,"7530 Chestnut Boulevard, Suite 900",Lancaster,KY,13201,https://www.maplewoodpediatricsphysicians.example,customer,A. Rivera,2023-06-24
+ACC-00525,Valley Neurology Specialists,"1726 Park Boulevard, Suite 700",Arlington,CA,08410,,prospect,M. Osei,2024-04-28
+ACC-00150,Vista Women's Health Center,"4160 Main Street, Suite 300",Chester,IN,98699,https://www.vistawomenshealthcenter.example/contact,customer,M. Osei,2025-12-01
+ACC-00249,"Greenfield Neurology Clinic, PLLC","5563 PINE DR., STE. 100",Milton,MA,55528,https://www.greenfieldneurologyclinic.example/contact,CUSTOMER,M. Osei,2023-08-09
+ACC-00556,Bennett Eye Care Associates,4903 Spruce Drive,Lebanon,MI,55568,http://www.bennetteyecareassociates.example/,prospect,T. Brooks,2024-12-30
+ACC-00594,Hillcrest Gastroenterology Physicians Inc.,"7067 MILL DR., STE. 800",Fairview,KY,93412,http://www.hillcrestgastroenterologyphysicians.example/,prospect,M. Osei,2024-02-18
+ACC-00053,Liberty Women's Health Clinic Inc.,8052 Cedar Ave,Arlington,AK,40089,LIBERTYWOMENSHEALTHCLINIC.EXAMPLE,CUSTOMER,S. Haddad,2023-08-14
+ACC-00086,"Keystone Urology Partners, P.C.",1589 Walnut Avenue Ste. 800,Georgetown,NJ,69042,www.keystoneurologypartners.example,customer,M. Osei,2025-03-12
+ACC-00193,  VISTA  INTERNAL MEDICINE GROUP,"3915 Washington Blvd., Ste. 600",Newport,MA,91158,https://vistainternalmedicinegroup.example,customer,J. Chen,2023-03-31
+ACC-00170,Orchard Internal Medicine Specialists,"3948 Chestnut Road, Suite 300",Hamilton,KY,48058,https://www.orchardinternalmedicinespecialists.example/contact,customer,P. Novak,2022-04-29
+ACC-00865,Highland Regional Health System 34,721 Hospital Drive,Winchester,MS,23251,HEALTHSYSTEM34.EXAMPLE,prospect,T. Brooks,2025-11-07
+ACC-00143,Cedar Women's Health Center,"4815 Cedar Avenue, Suite 100",Lebanon,MO,55766,CEDARWOMENSHEALTHCENTER.EXAMPLE,customer,J. Chen,2024-09-04
+ACC-00233,"Flores Urology Partners, PLLC","1420 Walnut Road, Ste. 700",Hudson,OK,14099,FLORESUROLOGYPARTNERS.EXAMPLE,customer,A. Rivera,2022-10-25
+ACC-00789,"  MEADOW  GASTROENTEROLOGY SPECIALISTS, PLLC",4197 Mill Dr. Ste. 200,Hudson,NJ,29883,MEADOWGASTROENTEROLOGYSPECIALISTS.EXAMPLE,prospect,P. Novak,2023-10-11
+ACC-00608,"Magnolia Women's Health Partners, P.C.",6684 PARK DRIVE,Clinton,OH,79718,MAGNOLIAWOMENSHEALTHPARTNERS.EXAMPLE,churned,S. Haddad,2021-11-14
+ACC-00111,Maplewood Women's Health Physicians,1420 Walnut Drive,Burlington,MO,28390,http://www.maplewoodwomenshealthphysicians.example/,customer,P. Novak,2024-08-23
+ACC-00110,Greenfield Urgent Care Center,8699 Maple Boulevard,Kingston,RI,43582,,customer,J. Chen,2023-08-27
+ACC-00346,Romero Internal Medicine Clinic LLC,992 WASHINGTON BOULEVARD STE. 900,Cleveland,ID,58078,https://www.romerointernalmedicineclinic.example,customer,P. Novak,2021-11-28
+ACC-00227,"CANYON EAR, NOSE & THROAT PHYSICIANS LLC",1726 Chestnut Ave Suite 900,Dover,ID,53423,www.canyonearnoseandthroatphysicians.example,customer,J. Chen,2024-02-22
+ACC-00022,"ORCHARD URGENT CARE CENTER, PLLC","5741 Cedar Blvd., Ste. 100",Riverside,AK,14631,https://www.orchardurgentcarecenter.example/contact,customer,J. Chen,2021-11-14
+ACC-00758,YAMAMOTO EYE CARE PHYSICIANS INC.,"8325 Maple St., Ste. 900",Lebanon,IA,11743,,prospect,S. Haddad,2023-10-22
+ACC-00351,Rosario Eye Care Center,"4216 River Drive, Suite 400",Salem,NV,25859,,customer,T. Brooks,2026-07-02
+ACC-00042,"Morningside Family Medicine Group, LLC",1039 Park Dr.,Chester,AR,55821,www.morningsidefamilymedicinegroup.example,customer,M. Osei,2026-04-23
+ACC-00131,Gallagher Orthopedics Center,8504 Oak Avenue,Newport,IA,73388,www.gallagherorthopedicscenter.example,customer,J. Chen,2025-02-24
+ACC-00289,"NEWBRIDGE PHYSICAL THERAPY PHYSICIANS, LLC",3092 CEDAR ST.,Florence,IN,10240,https://newbridgephysicaltherapyphysicians.example,customer,A. Rivera,2026-05-25
+ACC-00158,Huang Internal Medicine Partners,"3645 Walnut Road, Suite 100",Lebanon,TX,89955,https://huanginternalmedicinepartners.example,customer,P. Novak,2023-01-01
+ACC-00167,Lindqvist Neurology Clinic,"524 Spruce Road, Suite 200",Jackson,NE,30566,www.lindqvistneurologyclinic.example,customer,J. Chen,2025-03-09
+ACC-00323,DOGWOOD ORTHOPEDICS ASSOCIATES,6135 CHURCH ST.,Lancaster,ME,95570,DOGWOODORTHOPEDICSASSOCIATES.EXAMPLE,customer,M. Osei,2022-09-18
+ACC-00610,Obrien Neurology Associates,"4008 Walnut Drive, Suite 500",Franklin,TN,58803,,churned,P. Novak,2023-04-18
+ACC-00730,"Evergreen Dermatology Practice, P.C.",7070 Pine St.,Salem,ID,35514,https://www.evergreendermatologypractice.example,customer,M. Osei,2024-05-31
+ACC-00763,  RIVERBEND  BEHAVIORAL HEALTH SPECIALISTS INC.,9892 Elm Dr. Ste. 400,Lebanon,CA,08348,,churned,J. Chen,2022-02-05
+ACC-00421,HIGHLAND GASTROENTEROLOGY SPECIALISTS,"3144 Main Ave, Ste. 400",Lancaster,HI,81838,https://www.highlandgastroenterologyspecialists.example,customer,J. Chen,2023-10-03
+ACC-00112,Meadow Gastroenterology Specialists,4197 MILL DR. SUITE 200,Hudson,NJ,29883,meadowgastroenterologyspecialists.example,customer,P. Novak,2024-01-13
+ACC-00035,Delgado Urgent Care Associates,"639 Washington Boulevard, Suite 800",Hudson,ND,11462,https://www.delgadourgentcareassociates.example,customer,A. Rivera,2021-10-26
+ACC-00307,"  Maplewood  Urology Practice, P.C.",7933 SPRUCE ROAD,Fairview,ND,30103,www.maplewoodurologypractice.example,customer,S. Haddad,2025-03-09
+ACC-00693,Sagebrush Gastroenterology Specialists,5867 Hill Road,Dayton,MD,48103,https://www.sagebrushgastroenterologyspecialists.example,churned,T. Brooks,2026-02-14
+ACC-00071,Canyon Pediatrics Specialists,"9579 River Street, Suite 600",Jackson,VT,15956,https://canyonpediatricsspecialists.example,customer,M. Osei,2025-06-25
+ACC-00424,Okafor Behavioral Health Center,"7276 Maple Boulevard, Suite 500",Florence,MO,47431,www.okaforbehavioralhealthcenter.example,customer,A. Rivera,2024-01-07
+ACC-00824,LAKESIDE DERMATOLOGY PARTNERS,8115 Chestnut St.,Riverside,NM,70485,http://www.lakesidedermatologypartners.example/,customer,A. Rivera,2022-05-31
+ACC-00828,"MAGNOLIA WOMEN'S HEALTH PARTNERS, LLC",6684 PARK DRIVE,Clinton,OH,79718,,churned,P. Novak,2023-08-23
+ACC-00877,Oakmont Regional Health System 46,9 Hospital Drive,Georgetown,MS,91636,healthsystem46.example,customer,M. Osei,2022-03-28
+ACC-00241,Donovan Dermatology Associates,"8061 Elm Avenue, Suite 300",Newport,NM,81690,https://donovandermatologyassociates.example,customer,M. Osei,2021-09-14
+ACC-00622,Highland Neurology Partners,5059 Elm Road,Dayton,AL,28354,HIGHLANDNEUROLOGYPARTNERS.EXAMPLE,churned,M. Osei,2023-09-19
+ACC-00517,Canyon Dermatology Associates,"5341 Cedar Avenue, Suite 600",Salem,TX,83526,www.canyondermatologyassociates.example,prospect,J. Chen,2021-07-01
+ACC-00079,"  IRONWOOD  CARDIOLOGY PARTNERS, P.C.","5157 Hill Avenue, Ste. 800",Madison,WI,78592,https://www.ironwoodcardiologypartners.example,customer,T. Brooks,2026-08-08
+ACC-00512,Quail Internal Medicine Associates,"6191 Oak Avenue, Suite 100",Bristol,MO,12587,QUAILINTERNALMEDICINEASSOCIATES.EXAMPLE,prospect,P. Novak,2026-04-30
+ACC-00002,Keystone Physical Therapy Specialists,"8397 Chestnut Boulevard, Suite 500",Dover,NY,36559,https://www.keystonephysicaltherapyspecialists.example,customer,M. Osei,2024-02-23
+ACC-00638,Quail Cardiology Associates,"2975 Park Avenue, Suite 700",Kingston,MA,67372,http://www.quailcardiologyassociates.example/,churned,T. Brooks,2025-10-07
+ACC-00347,Blackwell Physical Therapy Associates,"635 Church Avenue, Suite 500",Oakland,WV,76859,http://www.blackwellphysicaltherapyassociates.example/,customer,J. Chen,2024-04-22
+ACC-00065,Timberline Gastroenterology Practice,1360 Walnut Boulevard,Florence,PA,81329,https://www.timberlinegastroenterologypractice.example,customer,J. Chen,2021-11-26
+ACC-00145,Hoffman Orthopedics Center,"2254 Chestnut Street, Suite 100",Bristol,CA,73770,hoffmanorthopedicscenter.example,customer,J. Chen,2022-10-20
+ACC-00009,Cedar Internal Medicine Associates,"8229 River Road, Suite 300",Fairview,NM,46325,https://cedarinternalmedicineassociates.example,customer,M. Osei,2022-10-14
+ACC-00325,"  Windmill  Urology Practice, P.C.",9290 MAIN ST.,Troy,MN,77269,WINDMILLUROLOGYPRACTICE.EXAMPLE,customer,A. Rivera,2025-01-10
+ACC-00114,Okafor Eye Care Physicians,"966 Maple Boulevard, Suite 400",Fairview,MS,42124,https://www.okaforeyecarephysicians.example/contact,customer,P. Novak,2023-06-17
+ACC-00153,Northgate Eye Care Clinic,"1318 Cedar Avenue, Suite 700",Auburn,AK,79799,,customer,T. Brooks,2024-08-26
+ACC-00712,"Birchwood Women's Health Partners, P.C.",815 Maple Ave,Greenville,ID,05548,birchwoodwomenshealthpartners.example,churned,J. Chen,2026-02-27
+ACC-00484,TANAKA BEHAVIORAL HEALTH PRACTICE INC.,6116 MILL DRIVE SUITE 800,Oakland,NV,58228,https://www.tanakabehavioralhealthpractice.example,prospect,P. Novak,2025-12-31
+ACC-00185,Abbott Urology Physicians,8572 Mill Drive,Greenville,MO,57465,http://www.abbotturologyphysicians.example/,customer,P. Novak,2026-10-22
+ACC-00804,"JACOBS CARDIOLOGY CENTER, LLC","7935 Park Rd, Suite 200",Hudson,NM,84457,www.jacobscardiologycenter.example,churned,M. Osei,2026-02-21
+ACC-00219,THORNTON PHYSICAL THERAPY GROUP LLC,1952 Washington Street,Burlington,CT,55030,www.thorntonphysicaltherapygroup.example,customer,S. Haddad,2024-09-27
+ACC-00787,MEADOW FAMILY MEDICINE ASSOCIATES,"7666 Walnut Ave, Ste. 800",Burlington,DC,45023,,customer,M. Osei,2025-03-12
+ACC-00203,"WINDMILL PEDIATRICS GROUP, P.C.",3868 Main Drive,Clayton,FL,24999,,customer,A. Rivera,2024-01-28
+ACC-00677,Pioneer Urology Clinic LLC,4299 Spruce Avenue,Burlington,SD,39225,https://pioneerurologyclinic.example,churned,A. Rivera,2026-04-25
+ACC-00798,Harbor Urgent Care Associates LLC,9599 Elm Ave,Troy,MN,31398,,prospect,J. Chen,2025-01-22
+ACC-00462,"Andersen Orthopedics Practice, PLLC",1674 River Ave Ste. 300,Winchester,OK,67770,andersenorthopedicspractice.example,prospect,M. Osei,2024-02-28
+ACC-00475,"EASTSIDE CARDIOLOGY PARTNERS, LLC",1377 Church Ave,Troy,PA,54404,,prospect,T. Brooks,2022-02-21
+ACC-00204,"Parkview Ear, Nose and Throat Partners","3944 Cedar Drive, Suite 200",Riverside,DE,44750,PARKVIEWEARNOSEANDTHROATPARTNERS.EXAMPLE,customer,T. Brooks,2026-02-01
+ACC-00050,Midtown Dermatology Associates,"9819 Pine Boulevard, Suite 300",Newport,MD,38558,midtowndermatologyassociates.example,customer,J. Chen,2026-01-21
+ACC-00547,Vasquez Gastroenterology Group,"394 Pine Road, Suite 300",Newport,ME,28905,https://vasquezgastroenterologygroup.example,prospect,M. Osei,2022-09-05
+ACC-00718,"Oakmont Orthopedics Group, P.C.",4255 Chestnut Street Ste. 700,Auburn,ND,30891,,customer,T. Brooks,2021-12-23
+ACC-00728,PATEL INTERNAL MEDICINE PHYSICIANS INC.,3053 Mill Rd Suite 200,Milton,CA,46030,,prospect,A. Rivera,2023-12-19
+ACC-00157,Southpoint Neurology Center,3432 Pine Boulevard,Salem,CA,14296,http://www.southpointneurologycenter.example/,customer,M. Osei,2023-04-27
+ACC-00015,Kim Gastroenterology Physicians,"6081 Chestnut Boulevard, Suite 300",Columbia,TX,30459,https://kimgastroenterologyphysicians.example,customer,J. Chen,2023-12-19
+ACC-00194,Ramirez Women's Health Clinic LLC,"8186 MILL RD, STE. 700",Springfield,NM,81787,https://www.ramirezwomenshealthclinic.example/contact,customer,P. Novak,2025-01-15
+ACC-00366,Oakridge Orthopedics Practice,9127 Maple Boulevard,Monroe,IA,25718,OAKRIDGEORTHOPEDICSPRACTICE.EXAMPLE,customer,S. Haddad,2025-10-30
+ACC-00403,Schwartz Neurology Clinic,"8193 Elm Avenue, Suite 800",Oakland,WA,33862,schwartzneurologyclinic.example,customer,P. Novak,2024-04-19
+ACC-00571,Harbor Eye Care Practice,4644 Main Avenue,Columbia,SC,93221,HARBOREYECAREPRACTICE.EXAMPLE,PROSPECT,S. Haddad,2021-11-25
+ACC-00771,ROSEWOOD NEUROLOGY GROUP INC.,4470 Park Blvd.,Riverside,AL,05188,https://www.rosewoodneurologygroup.example,prospect,A. Rivera,2025-12-21
+ACC-00445,Parkview Orthopedics Physicians,8988 Maple Boulevard,Salem,CA,73522,https://www.parkvieworthopedicsphysicians.example/contact,customer,A. Rivera,2021-07-14
+ACC-00451,"  Brookside  Eye Care Specialists, P.C.",7752 CEDAR AVE,Milton,NE,23626,www.brooksideeyecarespecialists.example,prospect,T. Brooks,2023-09-17
+ACC-00350,Millbrook Cardiology Practice,7204 Pine Street,Franklin,AL,66880,https://millbrookcardiologypractice.example,customer,T. Brooks,2025-04-22
+ACC-00370,Flores Women's Health Center,2802 River Boulevard,Jackson,NE,53609,http://www.floreswomenshealthcenter.example/,customer,S. Haddad,2023-09-07
+ACC-00268,Coastal Gastroenterology Partners,5805 Pine Road,Kingston,KS,28180,https://www.coastalgastroenterologypartners.example,customer,S. Haddad,2025-06-09
+ACC-00397,Quail Cardiology Group,9736 Mill Road,Columbia,PA,58663,https://www.quailcardiologygroup.example,customer,M. Osei,2026-10-25
+ACC-00536,"Elmhurst Ear, Nose and Throat Practice",2148 Lake Drive,Greenville,VA,73611,http://www.elmhurstearnoseandthroatpractice.example/,prospect,J. Chen,2025-11-04
+ACC-00682,"Birchwood Ear, Nose and Throat Partners","4976 River Road, Suite 500",Columbia,OK,89438,www.birchwoodearnoseandthroatpartners.example,churned,S. Haddad,2025-05-01
+ACC-00659,Northgate Dermatology Center,7828 Oak Street,Winchester,TX,02860,,churned,M. Osei,2024-02-21
+ACC-00108,Flores Dermatology Associates,2813 Spruce Road,Clinton,WY,27253,floresdermatologyassociates.example,customer,A. Rivera,2021-09-21
+ACC-00439,Zimmerman Cardiology Partners,4650 Walnut Road,Dover,UT,88698,https://www.zimmermancardiologypartners.example/contact,customer,J. Chen,2025-11-10
+ACC-00616,"  Summit  Orthopedics Specialists, PLLC",5193 RIVER ST. SUITE 800,Clinton,KS,38632,SUMMITORTHOPEDICSSPECIALISTS.EXAMPLE,churned,J. Chen,2024-08-25
+ACC-00039,Donovan Orthopedics Associates,"8261 Chestnut Street, Suite 100",Dayton,HI,85303,,customer,S. Haddad,2026-06-08
+ACC-00822,"Nakamura Pediatrics Practice, PLLC","2205 Cedar St., Suite 100",Ashland,AK,72079,https://www.nakamurapediatricspractice.example,prospect,T. Brooks,2024-03-12
+ACC-00673,Delgado Cardiology Clinic,2848 Washington Avenue,Newport,SC,81629,delgadocardiologyclinic.example,churned,P. Novak,2024-12-26
+ACC-00765,"Southpoint Women's Health Associates, P.C.",4435 Walnut Boulevard,Salem,HI,71634,https://southpointwomenshealthassociates.example,churned,A. Rivera,2024-08-29
+ACC-00733,Lindqvist Neurology Clinic Inc.,524 Spruce Road Suite 200,Jackson,NE,30566,,PROSPECT,S. Haddad,2022-07-19
+ACC-00101,Juniper Eye Care Partners,4803 Spruce Boulevard Ste. 300,Arlington,AZ,32539,junipereyecarepartners.example,customer,M. Osei,2022-06-16
+ACC-00724,LIGHTHOUSE PEDIATRICS GROUP,"736 Maple Dr., Ste. 700",Kingston,FL,71040,,customer,M. Osei,2022-10-14
+ACC-00334,"Huang Ear, Nose and Throat Group","9592 Park Street, Suite 300",Florence,SD,02999,https://www.huangearnoseandthroatgroup.example,customer,S. Haddad,2021-11-03
+ACC-00292,Liberty Behavioral Health Practice,"1079 Walnut Street, Suite 600",Lebanon,PA,38422,libertybehavioralhealthpractice.example,customer,P. Novak,2021-07-27
+ACC-00812,Jacobs Women's Health Associates Inc.,"685 Pine Road, Suite 300",Hamilton,ND,73466,https://www.jacobswomenshealthassociates.example/contact,prospect,M. Osei,2021-07-29
+ACC-00329,Birchwood Family Medicine Partners,7747 Washington Ave,Georgetown,NM,51641,https://www.birchwoodfamilymedicinepartners.example/contact,customer,T. Brooks,2025-01-17
+ACC-00767,"MORENO PHYSICAL THERAPY GROUP, PLLC",8318 CHURCH RD,Hudson,LA,47728,https://www.morenophysicaltherapygroup.example/contact,prospect,J. Chen,2021-07-23
+ACC-00343,Lindqvist Physical Therapy Center,"6103 Pine Avenue, Suite 900",Kingston,TX,38990,lindqvistphysicaltherapycenter.example,customer,J. Chen,2023-12-11
+ACC-00873,Ramirez Regional Health System 42,628 Hospital Drive,Madison,NM,22338,http://www.healthsystem42.example/,customer,J. Chen,2024-03-17
+ACC-00210,Yamamoto Neurology Center,"9505 Park Avenue, Suite 600",Monroe,NV,07149,https://www.yamamotoneurologycenter.example,customer,M. Osei,2023-08-01
+ACC-00821,Bennett Eye Care Center Inc.,8027 WASHINGTON ROAD STE. 100,Cleveland,FL,81583,http://www.bennetteyecarecenter.example/,prospect,A. Rivera,2026-11-04
+ACC-00736,"MIDTOWN NEUROLOGY CLINIC, P.C.","5597 Hill Blvd., Ste. 700",Manchester,MS,09208,midtownneurologyclinic.example,customer,J. Chen,2024-12-09
+ACC-00597,LAKESIDE PHYSICAL THERAPY PHYSICIANS INC.,"8995 ELM ST., SUITE 100",Madison,AL,74165,http://www.lakesidephysicaltherapyphysicians.example/,prospect,P. Novak,2025-05-30
+ACC-00222,"ASPEN NEUROLOGY PRACTICE, P.C.","6464 Mill Blvd., Ste. 700",Arlington,VA,69960,,customer,P. Novak,2022-03-31
+ACC-00636,Lighthouse Gastroenterology Group,"9715 Walnut Street, Suite 300",Newport,MN,85241,LIGHTHOUSEGASTROENTEROLOGYGROUP.EXAMPLE,churned,P. Novak,2026-01-30
+ACC-00470,Southpoint Cardiology Specialists,"6085 Maple Road, Suite 700",Dayton,MA,09233,SOUTHPOINTCARDIOLOGYSPECIALISTS.EXAMPLE,prospect,T. Brooks,2024-02-17
+ACC-00656,Gallagher Urology Clinic Inc.,"3949 CHESTNUT BLVD., STE. 700",Cleveland,UT,75078,,churned,S. Haddad,2024-07-24
+ACC-00592,Thornton Family Medicine Partners,4633 Cedar Avenue,Florence,CT,03042,www.thorntonfamilymedicinepartners.example,prospect,M. Osei,2025-12-28
+ACC-00602,"Lakeside Ear, Nose & Throat Group, P.C.",9948 Park Ave,Ashland,NE,43211,,churned,A. Rivera,2026-09-04
+ACC-00662,Vista Internal Medicine Specialists,6148 Walnut Rd Ste. 700,Jackson,AL,06839,https://www.vistainternalmedicinespecialists.example,CHURNED,J. Chen,2026-06-12
+ACC-00479,Bennett Cardiology Physicians LLC,8773 Hill Blvd.,Lexington,WV,43777,bennettcardiologyphysicians.example,prospect,S. Haddad,2026-11-01
+ACC-00368,Prairie Eye Care Clinic,225 River Avenue,Centerville,NM,22928,http://www.prairieeyecareclinic.example/,customer,M. Osei,2022-06-30
+ACC-00211,"  EVERGREEN  PEDIATRICS SPECIALISTS, PLLC","6311 Lake Drive, Suite 700",Chester,AL,40330,http://www.evergreenpediatricsspecialists.example/,customer,P. Novak,2025-07-06
+ACC-00309,Quail Women's Health Group,5397 Pine Avenue,Burlington,MS,92583,https://www.quailwomenshealthgroup.example/contact,customer,J. Chen,2023-03-03
+ACC-00639,Summit Gastroenterology Practice,"1522 River Boulevard, Suite 200",Milton,VA,94297,,churned,A. Rivera,2025-10-22
+ACC-00780,  LAKESIDE  NEUROLOGY SPECIALISTS INC.,"7075 Main Dr., Ste. 800",Dayton,WY,68343,,customer,S. Haddad,2025-09-02
+ACC-00394,"Ellison Eye Care Partners, PLLC",332 SPRUCE ST. STE. 400,Lebanon,AK,13537,https://www.ellisoneyecarepartners.example,customer,P. Novak,2023-01-13
+ACC-00312,Morningside Urgent Care Practice,"8971 Pine Road, Suite 100",Dayton,KS,61527,,customer,M. Osei,2026-05-04
+ACC-00575,Canyon Dermatology Group,"1367 Hill Road, Suite 200",Newport,PA,23231,https://www.canyondermatologygroup.example,prospect,M. Osei,2022-03-31
+ACC-00496,Elmhurst Pediatrics Physicians,"7962 Oak Avenue, Suite 300",Greenville,RI,80369,ELMHURSTPEDIATRICSPHYSICIANS.EXAMPLE,Prospect ,M. Osei,2026-10-11
+ACC-00603,Keystone Urology Clinic,"5621 Chestnut Avenue, Suite 600",Columbia,AR,32670,https://keystoneurologyclinic.example,churned,P. Novak,2026-05-18
+ACC-00161,Oakridge Pediatrics Specialists,"2521 Park Street, Suite 200",Oxford,AK,58308,,customer,S. Haddad,2026-10-24
+ACC-00011,Schwartz Internal Medicine Physicians,"2125 Mill Street, Suite 800",Newport,VT,38285,https://www.schwartzinternalmedicinephysicians.example,customer,T. Brooks,2022-05-09
+ACC-00332,Newbridge Neurology Center,6086 Hill Street,Cleveland,UT,61782,https://www.newbridgeneurologycenter.example,customer,T. Brooks,2025-03-16
+ACC-00692,Fitzgerald Orthopedics Clinic,"7549 Maple Boulevard, Suite 300",Cleveland,MT,51763,,CHURNED,A. Rivera,2022-06-07
+ACC-00532,"  Rosewood  Orthopedics Physicians, LLC",5871 MILL RD STE. 700,Burlington,IA,89287,,prospect,A. Rivera,2024-07-07
+ACC-00336,ROSEWOOD NEUROLOGY GROUP,4470 Park Blvd.,Riverside,AL,05188,http://www.rosewoodneurologygroup.example/,customer,T. Brooks,2022-05-03
+ACC-00428,Elmhurst Dermatology Group,"9207 River Avenue, Suite 700",Hamilton,MI,57366,www.elmhurstdermatologygroup.example,customer,J. Chen,2025-07-06
+ACC-00279,Aspen Women's Health Associates,"1624 Cedar Avenue, Suite 400",Riverside,TN,76726,aspenwomenshealthassociates.example,customer,M. Osei,2022-09-11
+ACC-00049,"  Westfield  Cardiology Center, PLLC",8434 Cedar Boulevard Ste. 500,Georgetown,UT,92139,westfieldcardiologycenter.example,customer,A. Rivera,2023-07-01
+ACC-00081,Thornton Urgent Care Clinic,6866 Hill Road,Lebanon,CA,60193,,customer,M. Osei,2022-06-20
+ACC-00456,Delgado Internal Medicine Practice,2976 Main Road,Oxford,NV,94505,DELGADOINTERNALMEDICINEPRACTICE.EXAMPLE,prospect,T. Brooks,2021-12-11
+ACC-00144,Rosario Dermatology Partners,"4334 Pine Drive, Suite 400",Columbia,KY,54229,,customer,A. Rivera,2023-05-29
+ACC-00583,Schwartz Gastroenterology Specialists LLC,"932 CHESTNUT AVE, STE. 400",Dover,WY,96047,,prospect,J. Chen,2023-09-26
+ACC-00582,"  Prairie  Urology Center, PLLC",8285 CEDAR DR. STE. 200,Centerville,IA,33809,https://www.prairieurologycenter.example/contact,prospect,J. Chen,2022-02-19
+ACC-00248,Lindqvist Dermatology Center,5799 Maple Avenue,Bristol,IN,49395,www.lindqvistdermatologycenter.example,customer,S. Haddad,2023-09-18
+ACC-00501,"  Pioneer  Internal Medicine Center, LLC",441 River Road,Lebanon,NC,50069,http://www.pioneerinternalmedicinecenter.example/,prospect,S. Haddad,2023-06-05
+ACC-00384,Parkview Women's Health Specialists,6733 Maple Drive,Oakland,VA,41513,parkviewwomenshealthspecialists.example,customer,P. Novak,2026-05-29
+ACC-00129,Peachtree Neurology Group,"1223 Washington Street, Suite 600",Madison,AL,54892,,customer,A. Rivera,2023-05-16
+ACC-00506,Harbor Urgent Care Associates,9599 Elm Avenue,Troy,MN,31398,https://www.harborurgentcareassociates.example,prospect,S. Haddad,2022-04-07
+ACC-00054,"Windmill Ear, Nose and Throat Partners","1706 Cedar Drive, Suite 700",Centerville,HI,19570,WINDMILLEARNOSEANDTHROATPARTNERS.EXAMPLE,customer,A. Rivera,2025-06-26
+ACC-00487,"Cedar Cardiology Clinic, LLC","9005 Mill Dr., Ste. 100",Cleveland,HI,77755,,prospect,T. Brooks,2023-11-01
+ACC-00486,"VALLEY PEDIATRICS PARTNERS, PLLC",4373 WASHINGTON RD,Florence,NY,61596,,prospect,P. Novak,2026-11-03
+ACC-00105,Schwartz Cardiology Center,"9025 Walnut Avenue, Suite 800",Arlington,AL,08896,SCHWARTZCARDIOLOGYCENTER.EXAMPLE,customer,P. Novak,2026-03-26
+ACC-00624,"Maplewood Orthopedics Group, PLLC",3404 HILL DRIVE SUITE 900,Centerville,AK,67683,MAPLEWOODORTHOPEDICSGROUP.EXAMPLE,churned,P. Novak,2022-01-26
+ACC-00463,"IRONWOOD ORTHOPEDICS CLINIC, PLLC",6566 River Ave,Salem,PA,32361,www.ironwoodorthopedicsclinic.example,prospect,M. Osei,2025-05-12
+ACC-00123,"Petrov Family Medicine Partners, P.C.",7465 Spruce Rd Suite 400,Clayton,KY,99109,www.petrovfamilymedicinepartners.example,customer,A. Rivera,2025-05-13
+ACC-00756,OBRIEN NEUROLOGY ASSOCIATES,"4008 Walnut Drive, Ste. 500",Franklin,TN,58803,,churned,J. Chen,2026-09-16
+ACC-00300,Millbrook Internal Medicine Partners,561 Church Street,Hudson,WY,19643,,customer,T. Brooks,2022-04-04
+ACC-00360,"BROOKSIDE EAR, NOSE AND THROAT PRACTICE INC.","4367 CEDAR DR., STE. 500",Georgetown,MN,19270,https://brooksideearnoseandthroatpractice.example,customer,S. Haddad,2024-01-18
+ACC-00182,Heritage Physical Therapy Group LLC,7988 Maple Boulevard,Milton,DC,63011,HERITAGEPHYSICALTHERAPYGROUP.EXAMPLE,customer,M. Osei,2022-12-04
+ACC-00795,"Northgate Behavioral Health Associates, LLC",5391 Park Street,Winchester,OR,04294,,prospect,S. Haddad,2024-02-03
+ACC-00098,Quail Pediatrics Clinic,5903 Park Drive,Manchester,VT,12250,,customer,A. Rivera,2023-10-04
+ACC-00809,"Hawthorne Gastroenterology Group, P.C.","2185 Cedar Boulevard, Ste. 500",Lebanon,FL,14613,https://hawthornegastroenterologygroup.example,customer,M. Osei,2022-07-22
+ACC-00405,  Gallagher  Urology Practice LLC,"5166 PINE AVE, SUITE 700",Auburn,TN,85494,https://gallagherurologypractice.example,customer,S. Haddad,2023-06-08
+ACC-00414,Westfield Internal Medicine Physicians,"1382 Hill Road, Suite 100",Cleveland,LA,14679,https://westfieldinternalmedicinephysicians.example,customer,A. Rivera,2021-10-20
+ACC-00195,Riverbend Women's Health Specialists,1844 Mill Street,Centerville,OR,07249,http://www.riverbendwomenshealthspecialists.example/,customer,M. Osei,2026-04-12
+ACC-00732,"Rosewood Women's Health Partners, LLC",1567 Mill Boulevard Ste. 500,Ashland,ME,01884,,customer,J. Chen,2026-11-11
+ACC-00061,"  Underwood  Dermatology Specialists, P.C.","2959 Chestnut Street, Suite 500",Winchester,IN,75331,https://www.underwooddermatologyspecialists.example/contact,customer,M. Osei,2022-02-28
+ACC-00378,"Nguyen Behavioral Health Specialists, PLLC",1051 Park Drive,Auburn,NM,69363,http://www.nguyenbehavioralhealthspecialists.example/,customer,A. Rivera,2024-02-11
+ACC-00681,  Larkspur  Neurology Partners,7732 Washington Rd,Marion,WV,93221,www.larkspurneurologypartners.example,churned,T. Brooks,2025-05-01
+ACC-00057,Aspen Family Medicine Group,6292 Cedar Avenue,Florence,HI,42822,,customer,T. Brooks,2025-06-06
+ACC-00510,Whitfield Dermatology Group,"2182 Park Street, Suite 300",Dayton,VA,72929,,prospect,T. Brooks,2024-08-20
+ACC-00711,Silverlake Urgent Care Center LLC,4711 Oak Blvd.,Florence,MD,46623,,prospect,J. Chen,2025-03-08
+ACC-00856,Ellison Regional Health System 25,544 Hospital Drive,Georgetown,IL,22920,http://www.healthsystem25.example/,prospect,A. Rivera,2024-06-21
+ACC-00492,Aspen Behavioral Health Practice,136 Mill Drive,Franklin,TX,53181,http://www.aspenbehavioralhealthpractice.example/,prospect,M. Osei,2021-07-30
+ACC-00490,Silverlake Urgent Care Center Inc.,4711 Oak Boulevard,Florence,MD,46623,http://www.silverlakeurgentcarecenter.example/,prospect,M. Osei,2022-12-10
+ACC-00655,"Oakmont Dermatology Partners, P.C.","2330 Elm Ave, Suite 800",Marion,MD,53783,https://www.oakmontdermatologypartners.example/contact,churned,J. Chen,2024-05-02
+ACC-00073,Sandstone Physical Therapy Physicians Inc.,6325 Washington Dr.,Newport,WI,87471,https://www.sandstonephysicaltherapyphysicians.example/contact,customer,A. Rivera,2026-04-24
+ACC-00513,Pinecrest Dermatology Physicians,452 Mill Street,Auburn,CA,83332,https://pinecrestdermatologyphysicians.example,prospect,J. Chen,2026-10-31
+ACC-00814,"  Summit  Orthopedics Group, PLLC",9357 Park Rd Ste. 600,Arlington,MT,84381,SUMMITORTHOPEDICSGROUP.EXAMPLE,customer,J. Chen,2022-05-24
+ACC-00382,Birchwood Internal Medicine Specialists,"9531 Hill Road, Suite 400",Ashland,SD,90629,,customer,S. Haddad,2024-04-11
+ACC-00802,"Sandstone Physical Therapy Physicians, P.C.",6325 Washington Dr.,Newport,WI,87471,,customer,J. Chen,2024-05-29
+ACC-00234,Stonebridge Physical Therapy Clinic LLC,9064 Chestnut Street Suite 300,Milton,WI,52787,,customer,P. Novak,2024-01-18
+ACC-00541,Iverson Physical Therapy Partners,3052 Washington Avenue,Hudson,MS,13647,https://www.iversonphysicaltherapypartners.example/contact,prospect,A. Rivera,2022-05-01
+ACC-00615,Schwartz Neurology Partners,"3150 Lake Road, Suite 600",Newport,WI,93430,schwartzneurologypartners.example,churned,S. Haddad,2021-08-12
+ACC-00342,"Millbrook Urology Partners, PLLC","3411 Mill St., Suite 500",Manchester,ND,37458,www.millbrookurologypartners.example,customer,M. Osei,2025-10-22
+ACC-00559,Abbott Urgent Care Physicians,6918 Chestnut Boulevard,Winchester,ME,02288,www.abbotturgentcarephysicians.example,prospect,M. Osei,2025-03-15
+ACC-00450,Sagebrush Dermatology Clinic,714 River Boulevard,Georgetown,TN,50170,http://www.sagebrushdermatologyclinic.example/,customer,T. Brooks,2021-08-02
+ACC-00400,Vasquez Cardiology Physicians,"3777 Lake Road, Suite 800",Lebanon,AZ,47252,https://vasquezcardiologyphysicians.example,customer,M. Osei,2023-11-25
+ACC-00139,Crossroads Behavioral Health Specialists,4088 Chestnut Road,Oakland,IN,76978,https://www.crossroadsbehavioralhealthspecialists.example/contact,customer,T. Brooks,2024-10-19
+ACC-00860,Stonebridge Regional Health System 29,649 Hospital Drive,Winchester,MS,00515,https://healthsystem29.example,customer,T. Brooks,2023-08-08
+ACC-00395,RIDGELINE INTERNAL MEDICINE ASSOCIATES INC.,3215 Oak Rd,Kingston,IA,97360,www.ridgelineinternalmedicineassociates.example,customer,P. Novak,2025-12-15
+ACC-00037,Nguyen Orthopedics Group,"5238 Maple Dr., Ste. 500",Oakland,ID,46607,www.nguyenorthopedicsgroup.example,customer,A. Rivera,2025-03-11
+ACC-00503,Keystone Internal Medicine Associates,6363 Church Street,Monroe,AL,94979,https://www.keystoneinternalmedicineassociates.example/contact,prospect,T. Brooks,2023-10-13
+ACC-00355,Magnolia Internal Medicine Partners,7718 River Drive,Franklin,MN,44517,magnoliainternalmedicinepartners.example,customer,P. Novak,2025-05-09
+ACC-00866,Romero Regional Health System 35,71 Hospital Drive,Riverside,VT,76225,HEALTHSYSTEM35.EXAMPLE,customer,A. Rivera,2024-02-22
+ACC-00714,"Pioneer Internal Medicine Center, LLC",441 River Rd,Lebanon,NC,50069,https://www.pioneerinternalmedicinecenter.example,prospect,A. Rivera,2022-03-15
+ACC-00743,"Parkview Pediatrics Partners, LLC","6684 PARK BOULEVARD, STE. 100",Marion,IL,67741,,customer,T. Brooks,2026-07-09
+ACC-00715,KEYSTONE BEHAVIORAL HEALTH GROUP LLC,4317 Chestnut St.,Jackson,NM,22728,,customer,A. Rivera,2021-10-31
+ACC-00030,Meadow Physical Therapy Associates,5904 Church Boulevard,Greenville,AR,93252,http://www.meadowphysicaltherapyassociates.example/,customer,M. Osei,2023-12-25
+ACC-00885,Flores Regional Health System 54,409 Hospital Drive,Clinton,IA,06170,HEALTHSYSTEM54.EXAMPLE,customer,P. Novak,2021-09-14
+ACC-00570,"ZIMMERMAN UROLOGY ASSOCIATES, PLLC","1297 Hill Boulevard, Ste. 100",Columbia,NE,64730,https://www.zimmermanurologyassociates.example/contact,prospect,T. Brooks,2021-09-17
+ACC-00341,"Canyon Cardiology Practice, P.C.","2033 Park Road, Ste. 400",Auburn,GA,61526,http://www.canyoncardiologypractice.example/,customer,M. Osei,2023-06-12
+ACC-00315,Midtown Physical Therapy Partners,"645 Mill Street, Suite 700",Florence,AR,84994,http://www.midtownphysicaltherapypartners.example/,customer,S. Haddad,2024-04-28
+ACC-00467,Silverlake Women's Health Partners,5368 Hill Boulevard,Lexington,TX,22484,,prospect,T. Brooks,2025-02-02
+ACC-00140,Kowalski Pediatrics Group,6009 Maple Drive,Dayton,RI,08759,https://kowalskipediatricsgroup.example,Customer ,P. Novak,2021-08-30
+ACC-00018,"SUNRISE INTERNAL MEDICINE GROUP, PLLC",5944 SPRUCE AVE SUITE 300,Marion,KY,11354,https://www.sunriseinternalmedicinegroup.example,customer,P. Novak,2025-08-18
+ACC-00579,Fitzgerald Urology Partners,4104 Main Boulevard,Manchester,VT,97893,,prospect,P. Novak,2021-08-31
+ACC-00290,Eastside Physical Therapy Associates,5109 Church Boulevard,Burlington,ND,92888,https://www.eastsidephysicaltherapyassociates.example,customer,M. Osei,2026-10-24
+ACC-00587,"OKAFOR PHYSICAL THERAPY PRACTICE, P.C.","2260 MILL RD, STE. 900",Dayton,MT,03983,http://www.okaforphysicaltherapypractice.example/,prospect,M. Osei,2025-09-23
+ACC-00669,Valley Dermatology Clinic,"8071 Elm Street, Suite 800",Cleveland,IL,04786,https://valleydermatologyclinic.example,churned,J. Chen,2026-02-03
+ACC-00171,"LIBERTY EAR, NOSE AND THROAT PRACTICE, PLLC","4598 Mill Blvd., Suite 200",Lexington,NC,51064,LIBERTYEARNOSEANDTHROATPRACTICE.EXAMPLE,customer,M. Osei,2026-05-03
+ACC-00379,Glenview Urgent Care Specialists,9632 Chestnut Road,Florence,VT,16830,https://glenviewurgentcarespecialists.example,customer,M. Osei,2025-12-13
+ACC-00459,Oakridge Pediatrics Physicians,"8315 Hill Road, Suite 200",Greenville,WA,31420,https://www.oakridgepediatricsphysicians.example/contact,prospect,S. Haddad,2022-03-03
+ACC-00616,"  Summit  Orthopedics Specialists, PLLC",5193 RIVER ST. SUITE 800,Clinton,KS,38632,SUMMITORTHOPEDICSSPECIALISTS.EXAMPLE,churned,J. Chen,2024-08-25
+ACC-00627,  Ellison  Urgent Care Practice,"229 Pine Dr., Ste. 600",Oxford,NC,74439,https://ellisonurgentcarepractice.example,churned,S. Haddad,2025-06-24
+ACC-00278,"IVERSON PHYSICAL THERAPY PRACTICE, P.C.","9777 CHURCH RD, STE. 100",Fairview,TX,75385,,customer,A. Rivera,2022-12-20
+ACC-00138,KINGSWAY WOMEN'S HEALTH SPECIALISTS,2118 Spruce St.,Monroe,LA,76937,http://www.kingswaywomenshealthspecialists.example/,customer,M. Osei,2022-05-25
+ACC-00344,Kingsway Urology Physicians,4133 CHESTNUT RD STE. 600,Cleveland,WI,22396,,customer,T. Brooks,2025-01-07
+ACC-00377,Redwood Eye Care Practice,737 Washington Boulevard,Manchester,AZ,19199,REDWOODEYECAREPRACTICE.EXAMPLE,customer,J. Chen,2024-08-30
+ACC-00491,Pinecrest Family Medicine Group,"3829 Lake Drive, Suite 100",Madison,WV,15750,https://www.pinecrestfamilymedicinegroup.example/contact,prospect,J. Chen,2023-03-22
+ACC-00118,Kingsway Urgent Care Associates,6718 Oak Drive,Hudson,NY,05053,http://www.kingswayurgentcareassociates.example/,customer,A. Rivera,2021-11-05
+ACC-00223,Highland Family Medicine Group,"908 Washington Drive, Suite 600",Kingston,VT,40887,https://www.highlandfamilymedicinegroup.example/contact,customer,J. Chen,2022-01-19
+ACC-00149,Hillcrest Pediatrics Center,"5235 Mill Road, Suite 500",Bristol,TN,73703,HILLCRESTPEDIATRICSCENTER.EXAMPLE,customer,T. Brooks,2026-06-18
+ACC-00637,Elmhurst Eye Care Group,"6667 Cedar Drive, Suite 400",Clinton,AR,07546,elmhursteyecaregroup.example,churned,P. Novak,2024-10-17
+ACC-00874,Prairie Regional Health System 43,680 Hospital Drive,Columbia,NC,19439,https://healthsystem43.example,prospect,P. Novak,2023-03-25
+ACC-00010,Tanaka Cardiology Physicians,"1618 Mill Avenue, Suite 400",Lexington,DC,88917,,customer,T. Brooks,2024-11-28
+ACC-00383,"  Lindqvist  Gastroenterology Clinic, P.C.","8595 HILL ROAD, STE. 700",Auburn,UT,40113,www.lindqvistgastroenterologyclinic.example,customer,P. Novak,2025-11-03
+ACC-00889,Hawthorne Regional Health System 58,937 Hospital Drive,Lexington,IA,27969,https://www.healthsystem58.example/contact,prospect,J. Chen,2022-10-08
+ACC-00878,Clearwater Regional Health System 47,268 Hospital Drive,Troy,SD,48833,www.healthsystem47.example,prospect,M. Osei,2022-01-20
+ACC-00304,OAKRIDGE INTERNAL MEDICINE CENTER LLC,2930 Walnut St.,Kingston,WY,54722,https://oakridgeinternalmedicinecenter.example,customer,S. Haddad,2023-10-16
+ACC-00168,"Bluegrass Ear, Nose and Throat Partners","5616 Spruce Avenue, Suite 300",Arlington,IN,38736,www.bluegrassearnoseandthroatpartners.example,customer,S. Haddad,2026-07-21
+ACC-00048,"  FOOTHILLS  DERMATOLOGY PRACTICE, LLC",1525 Pine Ave,Clayton,NJ,38339,www.foothillsdermatologypractice.example,customer,M. Osei,2026-02-28
+ACC-00797,"GLENVIEW PHYSICAL THERAPY PHYSICIANS, PLLC",9093 Pine Rd,Clinton,FL,28700,http://www.glenviewphysicaltherapyphysicians.example/,prospect,J. Chen,2025-04-22
+ACC-00842,Liberty Regional Health System 11,378 Hospital Drive,Manchester,VA,50422,http://www.healthsystem11.example/,prospect,P. Novak,2022-04-22
+ACC-00266,Meadow Family Medicine Associates Inc.,7666 WALNUT AVE SUITE 800,Burlington,DC,45023,https://meadowfamilymedicineassociates.example,customer,J. Chen,2024-06-18
+ACC-00549,"  Oakmont  Ear, Nose & Throat Clinic, LLC",4252 MILL ST. STE. 600,Winchester,AL,91965,http://www.oakmontearnoseandthroatclinic.example/,prospect,T. Brooks,2023-02-08
+ACC-00576,Pinecrest Neurology Clinic,"5736 Pine Drive, Suite 300",Columbia,CO,99929,https://pinecrestneurologyclinic.example,prospect,T. Brooks,2022-05-27
+ACC-00455,"  ROMERO  PEDIATRICS CLINIC, LLC",9722 Mill Dr. Ste. 600,Troy,SC,36473,https://www.romeropediatricsclinic.example,prospect,P. Novak,2022-11-24
+ACC-00890,Sunrise Regional Health System 59,798 Hospital Drive,Ashland,AK,13564,HEALTHSYSTEM59.EXAMPLE,customer,P. Novak,2022-07-29
+ACC-00720,Elmhurst Eye Care Group,"6667 Cedar Dr., Ste. 400",Clinton,AR,07546,,churned,J. Chen,2026-01-03
+ACC-00473,"Quail Gastroenterology Group, PLLC",7987 MAIN BLVD. STE. 100,Centerville,MD,90956,,prospect,A. Rivera,2021-12-14
+ACC-00046,"Petrov Physical Therapy Physicians, PLLC","3620 Chestnut Dr., Ste. 300",Oakland,WV,85594,www.petrovphysicaltherapyphysicians.example,customer,J. Chen,2024-05-25
+ACC-00327,Northgate Cardiology Specialists,"422 Walnut Drive, Suite 100",Hudson,TX,02682,,customer,A. Rivera,2023-08-11
+ACC-00699,BIRCHWOOD PEDIATRICS CLINIC INC.,905 Maple Boulevard,Lancaster,CT,23172,birchwoodpediatricsclinic.example,churned,J. Chen,2026-06-07
+ACC-00034,Redwood Pediatrics Clinic,"368 Chestnut Road, Suite 600",Oxford,AK,65686,https://redwoodpediatricsclinic.example,customer,M. Osei,2025-09-21
+ACC-00401,Liberty Eye Care Practice,"5246 ELM BLVD., STE. 400",Marion,LA,21852,libertyeyecarepractice.example,customer,P. Novak,2023-09-20
+ACC-00642,"KOWALSKI DERMATOLOGY ASSOCIATES, LLC",6439 Pine Dr. Ste. 800,Springfield,IN,39608,,churned,J. Chen,2024-07-28
+ACC-00781,FOXGLOVE UROLOGY GROUP,"5529 Hill Dr., Suite 800",Lexington,MD,30077,www.foxgloveurologygroup.example,customer,S. Haddad,2023-05-14
+ACC-00850,Harbor Regional Health System 19,639 Hospital Drive,Springfield,DE,21734,HEALTHSYSTEM19.EXAMPLE,customer,M. Osei,2023-11-28
+ACC-00741,"Foothills Dermatology Practice, P.C.",1525 Pine Ave,Clayton,NJ,38339,,customer,M. Osei,2025-05-06
+ACC-00533,Lindqvist Urgent Care Center,2144 Mill Street,Oakland,MA,63788,www.lindqvisturgentcarecenter.example,prospect,T. Brooks,2026-06-14
+ACC-00392,Keystone Urology Specialists LLC,6456 Church Ave,Dayton,DE,38975,www.keystoneurologyspecialists.example,customer,T. Brooks,2024-02-21
+ACC-00746,  Vasquez  Urology Practice,9868 Washington Blvd.,Milton,GA,66026,https://vasquezurologypractice.example,Prospect ,S. Haddad,2025-11-15
+ACC-00116,GOLDBERG UROLOGY GROUP,9726 HILL RD,Cleveland,OH,39735,,customer,M. Osei,2021-07-11
+ACC-00489,Rosario Urology Center,"5053 Washington Street, Suite 100",Oxford,AZ,55810,rosariourologycenter.example,prospect,J. Chen,2025-08-06
+ACC-00164,"Ellison Ear, Nose and Throat Center","3724 Mill Street, Suite 200",Hudson,ME,19608,ELLISONEARNOSEANDTHROATCENTER.EXAMPLE,customer,T. Brooks,2024-05-13
+ACC-00840,Meadow Regional Health System 9,970 Hospital Drive,Clinton,SC,82999,healthsystem9.example,prospect,P. Novak,2026-08-08
+ACC-00432,YAMAMOTO WOMEN'S HEALTH CLINIC,8981 Pine Ave,Madison,OK,24829,http://www.yamamotowomenshealthclinic.example/,customer,T. Brooks,2023-07-02
+ACC-00404,Prairie Pediatrics Physicians,"6289 Washington Street, Suite 100",Fairview,DE,99875,,customer,A. Rivera,2025-09-02
+ACC-00069,Sullivan Gastroenterology Associates,"2613 Mill Boulevard, Suite 200",Columbia,DC,69898,http://www.sullivangastroenterologyassociates.example/,customer,T. Brooks,2025-06-15
+ACC-00614,"  Chandra  Ear, Nose and Throat Partners, LLC",6478 Lake St. Ste. 900,Fairview,NV,60557,chandraearnoseandthroatpartners.example,churned,J. Chen,2025-06-04
+ACC-00445,Parkview Orthopedics Physicians,8988 Maple Boulevard,Salem,CA,73522,https://www.parkvieworthopedicsphysicians.example/contact,customer,A. Rivera,2021-07-14
+ACC-00687,"Elmhurst Ear, Nose and Throat Group",4492 Spruce Boulevard,Oxford,AL,80404,,churned,A. Rivera,2024-07-20
+ACC-00545,"Cornerstone Ear, Nose & Throat Associates, PLLC",7505 Pine Road,Fairview,VA,82790,http://www.cornerstoneearnoseandthroatassociates.example/,prospect,P. Novak,2021-12-17
+ACC-00738,"Southpoint Urgent Care Physicians, PLLC","7031 River Avenue, Suite 800",Oxford,NE,25013,,customer,T. Brooks,2022-04-28
+ACC-00591,WINDMILL URGENT CARE CLINIC INC.,"2956 Washington Ave, Ste. 600",Clayton,TN,02067,www.windmillurgentcareclinic.example,prospect,T. Brooks,2023-09-12
+ACC-00045,"Cornerstone Ear, Nose and Throat Specialists","7522 Oak Drive, Suite 700",Oakland,MI,92092,www.cornerstoneearnoseandthroatspecialists.example,customer,A. Rivera,2026-05-29
+ACC-00261,"FITZGERALD WOMEN'S HEALTH PRACTICE, PLLC","7359 Spruce Ave, Suite 500",Dover,NV,04731,https://fitzgeraldwomenshealthpractice.example,customer,J. Chen,2021-12-08
+ACC-00411,"Heritage Ear, Nose and Throat Center LLC",1354 Mill Road,Salem,NC,01262,https://www.heritageearnoseandthroatcenter.example/contact,CUSTOMER,J. Chen,2023-10-31
+ACC-00530,Glenview Eye Care Physicians,"292 Pine Road, Suite 300",Springfield,MN,80959,GLENVIEWEYECAREPHYSICIANS.EXAMPLE,prospect,T. Brooks,2026-03-21
+ACC-00245,Northgate Cardiology Physicians,"729 Washington Street, Suite 600",Franklin,TN,24748,https://www.northgatecardiologyphysicians.example,customer,S. Haddad,2025-05-20
+ACC-00465,"Bennett Internal Medicine Physicians, P.C.",7282 CEDAR AVE,Oxford,MO,70632,www.bennettinternalmedicinephysicians.example,prospect,T. Brooks,2026-10-27
+ACC-00815,  Ellison  Urgent Care Practice,"229 Pine Dr., Ste. 600",Oxford,NC,74439,,churned,M. Osei,2026-08-04
+ACC-00505,Lakeside Orthopedics Physicians,"6492 Chestnut Dr., Ste. 800",Columbia,AZ,04516,https://www.lakesideorthopedicsphysicians.example,prospect,P. Novak,2025-12-10
+ACC-00869,Rosewood Regional Health System 38,587 Hospital Drive,Lebanon,OR,32390,http://www.healthsystem38.example/,prospect,A. Rivera,2025-09-19
+ACC-00471,Northgate Urgent Care Associates Inc.,"5823 Walnut Ave, Suite 300",Chester,MT,32285,,prospect,M. Osei,2023-11-22
+ACC-00340,Southpoint Eye Care Clinic,"1730 Cedar Road, Suite 300",Oakland,DE,15995,southpointeyecareclinic.example,customer,S. Haddad,2023-02-18
+ACC-00493,"Rosewood Ear, Nose and Throat Partners",4087 Hill Avenue,Salem,CT,57503,,prospect,A. Rivera,2025-07-17
+ACC-00864,Romero Regional Health System 33,269 Hospital Drive,Oakland,MI,34264,https://www.healthsystem33.example,Customer ,A. Rivera,2023-02-21
+ACC-00601,Thornton Urology Practice Inc.,3099 Mill Blvd.,Troy,LA,36653,https://thorntonurologypractice.example,churned,S. Haddad,2022-03-12
+ACC-00270,Tanaka Dermatology Associates,"550 Oak Drive, Suite 400",Cleveland,GA,81121,http://www.tanakadermatologyassociates.example/,customer,J. Chen,2021-08-20
+ACC-00330,Beacon Behavioral Health Clinic,8285 Oak Boulevard,Centerville,MT,69304,https://beaconbehavioralhealthclinic.example,customer,T. Brooks,2024-12-31
+ACC-00320,Rosewood Eye Care Group,"8600 Walnut Avenue, Suite 300",Oxford,WV,13935,ROSEWOODEYECAREGROUP.EXAMPLE,customer,P. Novak,2022-11-04
+ACC-00858,Gateway Regional Health System 27,294 Hospital Drive,Monroe,FL,85249,https://www.healthsystem27.example/contact,Customer ,M. Osei,2023-04-12
+ACC-00589,Midtown Pediatrics Specialists,1882 Lake Street,Franklin,SC,44244,midtownpediatricsspecialists.example,prospect,M. Osei,2026-01-22
+ACC-00855,Beacon Regional Health System 24,84 Hospital Drive,Lancaster,TX,64999,https://www.healthsystem24.example/contact,prospect,A. Rivera,2021-10-22
+ACC-00649,"Moreno Pediatrics Physicians, P.C.",7625 Chestnut Drive Ste. 900,Newport,NY,77198,https://www.morenopediatricsphysicians.example,churned,A. Rivera,2026-10-15
+ACC-00055,Petrov Dermatology Group,8007 CHESTNUT DR. STE. 700,Cleveland,SC,21088,http://www.petrovdermatologygroup.example/,customer,T. Brooks,2026-02-22
+ACC-00435,Goldberg Urgent Care Center Inc.,"4802 WALNUT ST., SUITE 800",Newport,KS,93733,,customer,T. Brooks,2025-07-23
+ACC-00548,Southpoint Pediatrics Partners,1331 River Street,Salem,RI,94490,https://www.southpointpediatricspartners.example/contact,prospect,J. Chen,2024-01-02
+ACC-00578,Thornton Pediatrics Physicians,8136 Lake Boulevard,Auburn,KS,89685,,prospect,A. Rivera,2024-11-24
+ACC-00134,Aspen Gastroenterology Group,"4241 Hill Dr., Ste. 100",Fairview,SC,91528,,customer,J. Chen,2024-10-26
+ACC-00240,"ELMHURST URGENT CARE PRACTICE, LLC","482 Chestnut St., Ste. 600",Hudson,OH,95086,https://www.elmhursturgentcarepractice.example,customer,M. Osei,2024-08-03
+ACC-00647,"JACOBS CARDIOLOGY CENTER, LLC",7935 Park Road Ste. 200,Hudson,NM,84457,jacobscardiologycenter.example,churned,T. Brooks,2024-08-05
+ACC-00373,Parkview Pediatrics Partners,"6684 Park Boulevard, Suite 100",Marion,IL,67741,http://www.parkviewpediatricspartners.example/,customer,M. Osei,2024-11-06
+ACC-00495,Coastal Dermatology Specialists,"4343 Maple Drive, Suite 300",Monroe,GA,58603,www.coastaldermatologyspecialists.example,prospect,J. Chen,2024-02-04
+ACC-00457,Newbridge Behavioral Health Center,"8641 Oak Street, Suite 200",Salem,NY,37796,https://www.newbridgebehavioralhealthcenter.example,prospect,S. Haddad,2026-05-30
+ACC-00553,Delgado Pediatrics Clinic,"9541 Mill Boulevard, Suite 700",Clayton,SC,70083,DELGADOPEDIATRICSCLINIC.EXAMPLE,prospect,P. Novak,2026-09-24
+ACC-00739,"TAMARACK GASTROENTEROLOGY CLINIC, P.C.","9346 WASHINGTON DR., STE. 900",Bristol,CT,64464,,prospect,M. Osei,2024-02-23
+ACC-00232,"Nakamura Dermatology Specialists, LLC",4317 Chestnut Blvd. Suite 300,Georgetown,MO,76830,https://www.nakamuradermatologyspecialists.example,customer,P. Novak,2025-04-29
+ACC-00121,Beacon Urology Group,"7417 Walnut Avenue, Suite 400",Florence,HI,69626,www.beaconurologygroup.example,customer,S. Haddad,2023-04-28
+ACC-00871,Kingsway Regional Health System 40,298 Hospital Drive,Winchester,ME,44808,https://healthsystem40.example,prospect,S. Haddad,2025-01-05
+ACC-00110,Greenfield Urgent Care Center,8699 Maple Boulevard,Kingston,RI,43582,,customer,J. Chen,2023-08-27
+ACC-00454,Glenview Physical Therapy Physicians,9093 Pine Road,Clinton,FL,28700,https://www.glenviewphysicaltherapyphysicians.example/contact,prospect,P. Novak,2024-04-12
+ACC-00216,Windmill Cardiology Partners,"7644 Spruce Road, Suite 100",Kingston,DC,74540,www.windmillcardiologypartners.example,customer,P. Novak,2025-10-09
+ACC-00626,Brookside Physical Therapy Associates,"9366 Chestnut Road, Suite 600",Burlington,RI,25403,BROOKSIDEPHYSICALTHERAPYASSOCIATES.EXAMPLE,churned,P. Novak,2023-12-04
+ACC-00236,Midtown Urgent Care Clinic,8135 Church Drive,Clayton,SD,85637,,customer,M. Osei,2026-03-14
+ACC-00068,"  Beacon  Behavioral Health Specialists, PLLC","1793 Spruce Drive, Suite 700",Clayton,NM,73973,beaconbehavioralhealthspecialists.example,customer,P. Novak,2026-11-02
+ACC-00888,Westfield Regional Health System 57,220 Hospital Drive,Bristol,IN,44856,http://www.healthsystem57.example/,customer,A. Rivera,2024-04-28
+ACC-00612,Underwood Physical Therapy Group,"488 Chestnut Road, Suite 100",Lexington,GA,20363,https://underwoodphysicaltherapygroup.example,churned,P. Novak,2023-04-28
+ACC-00430,"Goldberg Family Medicine Center, P.C.",3316 Walnut Street,Dayton,AZ,50127,GOLDBERGFAMILYMEDICINECENTER.EXAMPLE,customer,T. Brooks,2022-10-03
+ACC-00440,Sagebrush Physical Therapy Partners,"3901 Maple Boulevard, Suite 900",Fairview,VA,68966,https://www.sagebrushphysicaltherapypartners.example/contact,customer,A. Rivera,2025-06-13
+ACC-00528,Stonebridge Physical Therapy Center,"1156 Spruce Road, Suite 300",Clinton,HI,61344,,prospect,J. Chen,2023-07-25
+ACC-00148,"Castillo Women's Health Group, LLC","4449 Washington Ave, Ste. 400",Lexington,VA,56303,https://castillowomenshealthgroup.example,customer,M. Osei,2023-12-03
+ACC-00837,Coastal Regional Health System 6,596 Hospital Drive,Springfield,IA,95956,HEALTHSYSTEM6.EXAMPLE,customer,S. Haddad,2026-10-14
+ACC-00326,"UNION CARDIOLOGY PHYSICIANS, PLLC",3007 Washington Rd,Georgetown,SC,25348,www.unioncardiologyphysicians.example,customer,T. Brooks,2022-02-04
+ACC-00537,IRONWOOD FAMILY MEDICINE GROUP INC.,9824 Main Rd Ste. 100,Monroe,MS,30658,https://www.ironwoodfamilymedicinegroup.example,prospect,M. Osei,2023-04-06
+ACC-00464,  PETROV  FAMILY MEDICINE ASSOCIATES,"5648 HILL RD, SUITE 900",Cleveland,CA,80489,https://www.petrovfamilymedicineassociates.example,prospect,T. Brooks,2025-02-20
+ACC-00276,Lighthouse Orthopedics Group,"3752 Hill Boulevard, Suite 300",Newport,VT,73430,www.lighthouseorthopedicsgroup.example,customer,S. Haddad,2022-10-25
+ACC-00703,"Delgado Gastroenterology Group, LLC",4682 CHURCH ST.,Milton,VA,08316,https://www.delgadogastroenterologygroup.example/contact,prospect,M. Osei,2024-10-22
+ACC-00250,Longview Family Medicine Group,8269 Lake Avenue,Florence,MI,41199,https://longviewfamilymedicinegroup.example,customer,M. Osei,2024-01-20
+ACC-00375,Union Family Medicine Partners,4212 Cedar Avenue,Clinton,KY,56674,,customer,M. Osei,2025-08-12
+ACC-00162,Cedar Orthopedics Practice,"9116 Cedar Boulevard, Suite 200",Greenville,AK,30771,http://www.cedarorthopedicspractice.example/,customer,M. Osei,2024-11-21
+ACC-00846,Zimmerman Regional Health System 15,681 Hospital Drive,Lebanon,HI,22333,HEALTHSYSTEM15.EXAMPLE,prospect,T. Brooks,2026-06-20
+ACC-00476,"Vasquez Internal Medicine Center, LLC","9465 Main Blvd., Ste. 200",Salem,WA,17440,https://vasquezinternalmedicinecenter.example,prospect,A. Rivera,2022-03-05
+ACC-00321,Ramirez Gastroenterology Partners,2188 River Boulevard,Milton,WI,38463,https://ramirezgastroenterologypartners.example,customer,P. Novak,2026-09-26
+ACC-00092,Zimmerman Pediatrics Center LLC,2930 Chestnut Rd Ste. 800,Newport,IA,62048,ZIMMERMANPEDIATRICSCENTER.EXAMPLE,customer,A. Rivera,2025-09-14
+ACC-00480,Andersen Physical Therapy Specialists,"6676 Park Drive, Suite 100",Clinton,KS,47289,www.andersenphysicaltherapyspecialists.example,prospect,S. Haddad,2022-04-16
+ACC-00385,"Aspen Ear, Nose and Throat Clinic","8648 Park Drive, Suite 800",Dayton,MD,96296,https://aspenearnoseandthroatclinic.example,customer,S. Haddad,2024-06-26
+ACC-00358,"Valley Ear, Nose and Throat Practice","1430 Elm Drive, Suite 400",Chester,CT,80501,www.valleyearnoseandthroatpractice.example,customer,T. Brooks,2023-11-05
+ACC-00443,"Willow Ear, Nose and Throat Center","4763 River Road, Suite 800",Dover,WI,26300,willowearnoseandthroatcenter.example,customer,S. Haddad,2022-11-19
+ACC-00346,Romero Internal Medicine Clinic LLC,992 WASHINGTON BOULEVARD STE. 900,Cleveland,ID,58078,https://www.romerointernalmedicineclinic.example,customer,P. Novak,2021-11-28
+ACC-00538,Romero Family Medicine Partners,908 Pine Avenue,Dover,NE,12103,https://www.romerofamilymedicinepartners.example/contact,prospect,T. Brooks,2023-12-14
+ACC-00727,"Flores Women's Health Center, LLC",2802 River Boulevard,Jackson,NE,53609,floreswomenshealthcenter.example,customer,J. Chen,2024-02-05
+ACC-00220,Rosario Internal Medicine Group,"856 Maple Road, Suite 800",Burlington,NE,60619,http://www.rosariointernalmedicinegroup.example/,customer,M. Osei,2025-01-20
+ACC-00834,Coastal Regional Health System 3,271 Hospital Drive,Newport,TX,98414,healthsystem3.example,customer,S. Haddad,2022-06-25
+ACC-00231,Westfield Urology Clinic,2386 Elm Avenue,Kingston,NY,70619,westfieldurologyclinic.example,customer,P. Novak,2023-05-08
+ACC-00024,  Chandra  Physical Therapy Physicians,7855 Maple Drive,Hamilton,ID,22436,,customer,J. Chen,2025-01-10
+ACC-00710,Gallagher Gastroenterology Physicians LLC,"8128 Mill Blvd., Ste. 100",Columbia,NV,40939,,customer,S. Haddad,2023-06-26
+ACC-00520,"  HAWTHORNE  PHYSICAL THERAPY PHYSICIANS, P.C.","5393 Pine Dr., Ste. 600",Troy,SC,91536,https://hawthornephysicaltherapyphysicians.example,PROSPECT,J. Chen,2024-03-01
+ACC-00691,Lighthouse Neurology Associates,"1693 Cedar Boulevard, Suite 100",Dayton,ID,68154,https://www.lighthouseneurologyassociates.example/contact,churned,J. Chen,2025-08-26
+ACC-00678,"  MIDTOWN  CARDIOLOGY CLINIC, LLC",4630 OAK AVENUE SUITE 800,Cleveland,MD,78528,,churned,A. Rivera,2023-12-29
+ACC-00159,Sandstone Pediatrics Group,"2749 Main Street, Suite 100",Clinton,AZ,96530,https://www.sandstonepediatricsgroup.example/contact,customer,P. Novak,2023-08-02
+ACC-00142,Hawthorne Orthopedics Associates Inc.,"6631 LAKE BLVD., STE. 700",Clayton,AK,54807,https://hawthorneorthopedicsassociates.example,customer,A. Rivera,2024-12-29
+ACC-00237,Petrov Pediatrics Associates,"2568 Chestnut Road, Suite 700",Monroe,MS,22890,https://petrovpediatricsassociates.example,customer,P. Novak,2024-04-25
+ACC-00376,Coastal Urgent Care Partners,"3404 Cedar Avenue, Suite 500",Jackson,IL,47076,https://coastalurgentcarepartners.example,customer,T. Brooks,2023-02-25
+ACC-00875,Northgate Regional Health System 44,295 Hospital Drive,Arlington,IL,27134,healthsystem44.example,customer,M. Osei,2024-02-23
+ACC-00550,"  OAKRIDGE  EYE CARE GROUP, PLLC","9721 ELM BLVD., STE. 800",Clinton,SD,87134,oakridgeeyecaregroup.example,prospect,T. Brooks,2026-02-17
+ACC-00561,Andersen Pediatrics Associates,9869 Lake Rd,Salem,SC,39979,https://www.andersenpediatricsassociates.example/contact,prospect,M. Osei,2026-05-21
+ACC-00387,Ironwood Orthopedics Physicians Inc.,4658 Main Dr.,Cleveland,ND,69947,www.ironwoodorthopedicsphysicians.example,customer,M. Osei,2021-12-11
+ACC-00361,"BLACKWELL DERMATOLOGY CLINIC, PLLC",3726 PARK STREET,Jackson,KY,45116,https://www.blackwelldermatologyclinic.example,customer,T. Brooks,2021-09-02
+ACC-00115,Oakmont Orthopedics Group,"4255 Chestnut Street, Suite 700",Auburn,ND,30891,,customer,M. Osei,2024-10-11
+ACC-00830,"  Ironwood  Orthopedics Physicians, PLLC",4658 Main Dr.,Cleveland,ND,69947,,customer,J. Chen,2023-06-14
+ACC-00806,"  Whitfield  Dermatology Group, P.C.",2182 Park St. Ste. 300,Dayton,VA,72929,https://whitfielddermatologygroup.example,prospect,T. Brooks,2023-09-08
+ACC-00672,Silverlake Pediatrics Specialists,"9876 Washington Road, Suite 700",Franklin,AZ,50685,,churned,T. Brooks,2023-11-30
+ACC-00386,"ANDERSEN EAR, NOSE AND THROAT PHYSICIANS INC.","7267 WALNUT ST., STE. 300",Clayton,NJ,07477,ANDERSENEARNOSEANDTHROATPHYSICIANS.EXAMPLE,customer,M. Osei,2026-08-11
+ACC-00085,BIRCHWOOD UROLOGY GROUP INC.,"783 Pine Dr., Ste. 100",Dayton,MN,15824,https://birchwoodurologygroup.example,customer,M. Osei,2021-08-21
+ACC-00100,Andersen Orthopedics Physicians,"6872 Lake Road, Suite 800",Bristol,TN,61308,ANDERSENORTHOPEDICSPHYSICIANS.EXAMPLE,customer,T. Brooks,2024-09-17
+ACC-00426,Lighthouse Pediatrics Group Inc.,"736 Maple Dr., Ste. 700",Kingston,FL,71040,lighthousepediatricsgroup.example,customer,J. Chen,2024-12-19
+ACC-00762,  OAKRIDGE  EYE CARE GROUP INC.,"9721 Elm Blvd., Ste. 800",Clinton,SD,87134,,prospect,M. Osei,2024-05-05
+ACC-00884,Maplewood Regional Health System 53,420 Hospital Drive,Chester,ID,96294,HEALTHSYSTEM53.EXAMPLE,PROSPECT,J. Chen,2026-02-09
+ACC-00835,Meadow Regional Health System 4,196 Hospital Drive,Marion,KY,80297,http://www.healthsystem4.example/,prospect,M. Osei,2021-08-04
+ACC-00499,"  Sunrise  Gastroenterology Associates, P.C.",9823 MAPLE RD SUITE 600,Chester,AR,98730,https://www.sunrisegastroenterologyassociates.example/contact,prospect,M. Osei,2022-05-12
+ACC-00269,Pinecrest Pediatrics Practice,2602 Walnut Boulevard,Clinton,CT,33880,pinecrestpediatricspractice.example,customer,T. Brooks,2022-01-19
+ACC-00737,"Redwood Physical Therapy Physicians, PLLC",1669 Elm Avenue Suite 400,Oxford,KY,92327,https://www.redwoodphysicaltherapyphysicians.example,prospect,S. Haddad,2023-04-10
+ACC-00805,SCHWARTZ FAMILY MEDICINE ASSOCIATES INC.,6856 Washington Avenue Suite 300,Springfield,IL,66788,www.schwartzfamilymedicineassociates.example,customer,M. Osei,2023-12-03
+ACC-00604,ERIKSEN PHYSICAL THERAPY GROUP LLC,5004 Elm Boulevard,Springfield,UT,62069,http://www.eriksenphysicaltherapygroup.example/,churned,T. Brooks,2021-07-10
+ACC-00184,"Prairie Ear, Nose and Throat Specialists","931 Park Drive, Suite 200",Greenville,NV,76272,,customer,S. Haddad,2026-03-19
+ACC-00169,Oakridge Internal Medicine Physicians,"6136 Chestnut Road, Suite 200",Centerville,WV,82061,,customer,M. Osei,2021-11-05
