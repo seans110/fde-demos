@@ -1,0 +1,13 @@
+id,asset_id,opened_date,type,cost
+WO-1001,AST-200,2026-09-02,preventive,125.50
+WO-1002,AST-201,2026-09-03,corrective,980.00
+WO-1003,AST-202,2026-09-05,inspection,0
+WO-1004,AST-200,2026-13-45,preventive,60.00
+WO-1005,AST-203,2026-09-09,emergency,-250.00
+WO-1006,AST-204,2026-09-11,upgrade,410.25
+WO-1007,,2026-09-12,corrective,75.00
+WO-1002,AST-205,2026-09-15,inspection,40.00
+WO-1008,AST-206,2026-09-18,Emergency,1830.75
+WO-1009,AST-201,2026-10-01,preventive,99.99
+WO-1010,AST-207,2026-10-04,corrective,312.40
+WO-1011,AST-208,2026-10-07,inspection,55

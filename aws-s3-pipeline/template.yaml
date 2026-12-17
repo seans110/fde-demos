@@ -1,0 +1,124 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Work-order CSV pipeline. A CSV in the input bucket triggers a Lambda that
+  validates each row, writes clean rows as JSON Lines and a quality report
+  to the output bucket.
+
+# Bucket and function names are built from the stack name instead of being
+# generated. That lets the IAM policy name exact ARNs without a circular
+# dependency between the bucket, its notification and the function's role.
+# The stack name must therefore be lowercase (S3 bucket naming rules).
+
+Resources:
+  InputBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "${AWS::StackName}-input-${AWS::AccountId}"
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  OutputBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "${AWS::StackName}-output-${AWS::AccountId}"
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  ValidatorLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${AWS::StackName}-validator"
+      RetentionInDays: 14
+
+  # Least privilege: read objects from the input bucket, write objects under
+  # two prefixes of the output bucket, write to this function's own log group.
+  # No list, delete or wildcard-resource permissions.
+  ValidatorRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: validator-least-privilege
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ReadInputObjects
+                Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub "arn:${AWS::Partition}:s3:::${AWS::StackName}-input-${AWS::AccountId}/*"
+              - Sid: WriteOutputObjects
+                Effect: Allow
+                Action: s3:PutObject
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:s3:::${AWS::StackName}-output-${AWS::AccountId}/clean/*"
+                  - !Sub "arn:${AWS::Partition}:s3:::${AWS::StackName}-output-${AWS::AccountId}/reports/*"
+              - Sid: WriteOwnLogs
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !Sub "${ValidatorLogGroup.Arn}"
+
+  ValidatorFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: esbuild
+      BuildProperties:
+        EntryPoints:
+          - src/handler.ts
+        Target: node20
+        Format: cjs
+        Minify: false
+        Sourcemap: false
+        # The AWS SDK v3 ships with the nodejs20.x runtime.
+        External:
+          - "@aws-sdk/*"
+    Properties:
+      FunctionName: !Sub "${AWS::StackName}-validator"
+      CodeUri: .
+      Handler: handler.handler
+      Runtime: nodejs20.x
+      Architectures:
+        - arm64
+      MemorySize: 256
+      Timeout: 30
+      Role: !GetAtt ValidatorRole.Arn
+      LoggingConfig:
+        LogGroup: !Ref ValidatorLogGroup
+      Environment:
+        Variables:
+          OUTPUT_BUCKET: !Sub "${AWS::StackName}-output-${AWS::AccountId}"
+      Events:
+        CsvUploaded:
+          Type: S3
+          Properties:
+            Bucket: !Ref InputBucket
+            Events: s3:ObjectCreated:*
+            Filter:
+              S3Key:
+                Rules:
+                  - Name: suffix
+                    Value: .csv
+
+Outputs:
+  InputBucketName:
+    Description: Upload work-order CSV files here
+    Value: !Ref InputBucket
+  OutputBucketName:
+    Description: Clean JSON Lines (clean/) and quality reports (reports/)
+    Value: !Ref OutputBucket
+  ValidatorFunctionName:
+    Value: !Ref ValidatorFunction
