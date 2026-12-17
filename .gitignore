@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+*.duckdb
+.aws-sam/
+target/
+logs/
+.env
